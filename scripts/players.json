@@ -1,0 +1,9565 @@
+{
+"updated": "2026-12-02",
+"note": "src=resmi: takimin kendi kadro sayfasi. src=kanal: channel.json (en son guncellenen kanal kazanir). alts: ayni ad baska takimda da gecti.",
+"players": {
+"isaiah adams": {
+"name": "Isaiah Adams",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"joey aguilar": {
+"name": "Joey Aguilar",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"tyler allgeier": {
+"name": "Tyler Allgeier",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"budda baker": {
+"name": "Budda Baker",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"carson beck": {
+"name": "Carson Beck",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"baron browning": {
+"name": "Baron Browning",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"denzel burke": {
+"name": "Denzel Burke",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"kei'trel clark": {
+"name": "Kei'Trel Clark",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"l.j. collier": {
+"name": "L.J. Collier",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"zaven collins": {
+"name": "Zaven Collins",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"hayden conner": {
+"name": "Hayden Conner",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"kitan crawford": {
+"name": "Kitan Crawford",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"kingsley eguakun": {
+"name": "Kingsley Eguakun",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"simi fehoko": {
+"name": "Simi Fehoko",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"hjalte froholdt": {
+"name": "Hjalte Froholdt",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"josh fryar": {
+"name": "Josh Fryar",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"jon gaines ii": {
+"name": "Jon Gaines II",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"jack gibbens": {
+"name": "Jack Gibbens",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"blake gillikin": {
+"name": "Blake Gillikin",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"jared harrison-hunte": {
+"name": "Jared Harrison-Hunte",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"elijah higgins": {
+"name": "Elijah Higgins",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"evan hull": {
+"name": "Evan Hull",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"josh johnson": {
+"name": "Josh Johnson",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"kalen king": {
+"name": "Kalen King",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"bam knight": {
+"name": "Bam Knight",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"casey kreiter": {
+"name": "Casey Kreiter",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"eku leota": {
+"name": "Eku Leota",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"hunter long": {
+"name": "Hunter Long",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi",
+"alts": [
+{
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"roy lopez": {
+"name": "Roy Lopez",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"trey mcbride": {
+"name": "Trey McBride",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"max melton": {
+"name": "Max Melton",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"walter nolen iii": {
+"name": "Walter Nolen III",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"teagan quitoriano": {
+"name": "Teagan Quitoriano",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"darius robinson": {
+"name": "Darius Robinson",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"chad ryland": {
+"name": "Chad Ryland",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"isaac seumalo": {
+"name": "Isaac Seumalo",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi",
+"alts": [
+{
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"karson sharar": {
+"name": "Karson Sharar",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"cody simon": {
+"name": "Cody Simon",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"kedon slovis": {
+"name": "Kedon Slovis",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"dante stills": {
+"name": "Dante Stills",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"josh sweat": {
+"name": "Josh Sweat",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"dadrion taylor-demerson": {
+"name": "Dadrion Taylor-Demerson",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"starling thomas v": {
+"name": "Starling Thomas V",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"reggie virgil": {
+"name": "Reggie Virgil",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"harrison wallace iii": {
+"name": "Harrison Wallace III",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"elijah wilkinson": {
+"name": "Elijah Wilkinson",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"garrett williams": {
+"name": "Garrett Williams",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"jayden williams": {
+"name": "Jayden Williams",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"ke'shawn williams": {
+"name": "Ke'Shawn Williams",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"wydett williams jr.": {
+"name": "Wydett Williams Jr.",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jedrick wills": {
+"name": "Jedrick Wills",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"mack wilson sr.": {
+"name": "Mack Wilson Sr.",
+"team": "Arizona Cardinals",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"yasir abdullah": {
+"name": "Yasir Abdullah",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"jake bailey": {
+"name": "Jake Bailey",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"matthew bergeron": {
+"name": "Matthew Bergeron",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"chris blair": {
+"name": "Chris Blair",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"billy bowman jr.": {
+"name": "Billy Bowman Jr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"zachariah branch": {
+"name": "Zachariah Branch",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"sydney brown": {
+"name": "Sydney Brown",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"beaux collins": {
+"name": "Beaux Collins",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"andy dalton": {
+"name": "Andy Dalton",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"kendal daniels": {
+"name": "Kendal Daniels",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"divine deablo": {
+"name": "Divine Deablo",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"gervon dexter sr.": {
+"name": "Gervon Dexter Sr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi",
+"alts": [
+{
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"brandon dorlus": {
+"name": "Brandon Dorlus",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"jahan dotson": {
+"name": "Jahan Dotson",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"mike ford jr": {
+"name": "Mike Ford Jr",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"zach harrison": {
+"name": "Zach Harrison",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"demarcco hellams": {
+"name": "DeMarcco Hellams",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"c.j. henderson": {
+"name": "C.J. Henderson",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"khalil herbert": {
+"name": "Khalil Herbert",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kyle hinton": {
+"name": "Kyle Hinton",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"austin hooper": {
+"name": "Austin Hooper",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi",
+"alts": [
+{
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"mike hughes": {
+"name": "Mike Hughes",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"corey levin": {
+"name": "Corey Levin",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"chris lindstrom": {
+"name": "Chris Lindstrom",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"drake london": {
+"name": "Drake London",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"lacale london": {
+"name": "LaCale London",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"robert longerbeam": {
+"name": "Robert Longerbeam",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"jake matthews": {
+"name": "Jake Matthews",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"liam mccullough": {
+"name": "Liam McCullough",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"jake moody": {
+"name": "Jake Moody",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"nick muse": {
+"name": "Nick Muse",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"ethan onianwa": {
+"name": "Ethan Onianwa",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"james pearce jr.": {
+"name": "James Pearce Jr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "ED",
+"src": "resmi"
+},
+"michael penix jr.": {
+"name": "Michael Penix Jr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"harold perkins jr.": {
+"name": "Harold Perkins Jr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"kyle pitts sr.": {
+"name": "Kyle Pitts Sr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"bijan robinson": {
+"name": "Bijan Robinson",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"jammie robinson": {
+"name": "Jammie Robinson",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"maason smith": {
+"name": "Maason Smith",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"za'darius smith": {
+"name": "Za'Darius Smith",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"charles snowden": {
+"name": "Charles Snowden",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"jack strand": {
+"name": "Jack Strand",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"jawaan taylor": {
+"name": "Jawaan Taylor",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "OT",
+"src": "resmi"
+},
+"a.j. terrell jr.": {
+"name": "A.J. Terrell Jr.",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"avieon terrell": {
+"name": "Avieon Terrell",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"cameron thomas": {
+"name": "Cameron Thomas",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"andrew vorhees": {
+"name": "Andrew Vorhees",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"xavier watts": {
+"name": "Xavier Watts",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"cameron williams": {
+"name": "Cameron Williams",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "OT",
+"src": "resmi"
+},
+"charlie woerner": {
+"name": "Charlie Woerner",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"josh woods": {
+"name": "Josh Woods",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"olamide zaccheaus": {
+"name": "Olamide Zaccheaus",
+"team": "Atlanta Falcons",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi",
+"alts": [
+{
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"rasheen ali": {
+"name": "Rasheen Ali",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"mark andrews": {
+"name": "Mark Andrews",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"chidobe awuzie": {
+"name": "Chidobe Awuzie",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"rashod bateman": {
+"name": "Rashod Bateman",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"jacoby brissett": {
+"name": "Jacoby Brissett",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"teddye buchanan": {
+"name": "Teddye Buchanan",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"ethan burke": {
+"name": "Ethan Burke",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"calais campbell": {
+"name": "Calais Campbell",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"josh cuevas": {
+"name": "Josh Cuevas",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"ryan eckley": {
+"name": "Ryan Eckley",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"chuma edoga": {
+"name": "Chuma Edoga",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OT",
+"src": "resmi"
+},
+"joe fagnano": {
+"name": "Joe Fagnano",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"zay flowers": {
+"name": "Zay Flowers",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"mike green": {
+"name": "Mike Green",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"kyle hamilton": {
+"name": "Kyle Hamilton",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jaylinn hawkins": {
+"name": "Jaylinn Hawkins",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"trey hendrickson": {
+"name": "Trey Hendrickson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"derrick henry": {
+"name": "Derrick Henry",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"matt hibner": {
+"name": "Matt Hibner",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jay higgins iv": {
+"name": "Jay Higgins IV",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"justice hill": {
+"name": "Justice Hill",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"marlon humphrey": {
+"name": "Marlon Humphrey",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"vega ioane": {
+"name": "Vega Ioane",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"keondre jackson": {
+"name": "Keondre Jackson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"john jenkins": {
+"name": "John Jenkins",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "NT",
+"src": "resmi"
+},
+"emery jones jr.": {
+"name": "Emery Jones Jr.",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"travis jones": {
+"name": "Travis Jones",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"cam jurgens": {
+"name": "Cam Jurgens",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "C",
+"src": "resmi",
+"alts": [
+{
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"ja'kobi lane": {
+"name": "Ja'Kobi Lane",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"nnamdi madubuike": {
+"name": "Nnamdi Madubuike",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"keyon martin": {
+"name": "Keyon Martin",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"nick moore": {
+"name": "Nick Moore",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"ryan neuzil": {
+"name": "Ryan Neuzil",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"riley patterson": {
+"name": "Riley Patterson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"aeneas peebles": {
+"name": "Aeneas Peebles",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"adam randall": {
+"name": "Adam Randall",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"chandler rivers": {
+"name": "Chandler Rivers",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"roger rosengarten": {
+"name": "Roger Rosengarten",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"elijah sarratt": {
+"name": "Elijah Sarratt",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"john simpson": {
+"name": "John Simpson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"trenton simpson": {
+"name": "Trenton Simpson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"roquan smith": {
+"name": "Roquan Smith",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"ronnie stanley": {
+"name": "Ronnie Stanley",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"malaki starks": {
+"name": "Malaki Starks",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"t.j. tampa jr.": {
+"name": "T.J. Tampa Jr.",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"carson vinson": {
+"name": "Carson Vinson",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"devontez walker": {
+"name": "Devontez Walker",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"k'von wallace": {
+"name": "K'Von Wallace",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"broderick washington jr.": {
+"name": "Broderick Washington Jr.",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"nate wiggins": {
+"name": "Nate Wiggins",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"zion young": {
+"name": "Zion Young",
+"team": "Baltimore Ravens",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"bobby brown iii": {
+"name": "Bobby Brown III",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"derrick brown": {
+"name": "Derrick Brown",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"corey bullock": {
+"name": "Corey Bullock",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OT",
+"src": "resmi"
+},
+"jalen coker": {
+"name": "Jalen Coker",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"malcolm dewalt iv": {
+"name": "Malcolm DeWalt IV",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"tyrel dodson": {
+"name": "Tyrel Dodson",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"terah edwards": {
+"name": "TeRah Edwards",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"trevor etienne": {
+"name": "Trevor Etienne",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"mitchell evans": {
+"name": "Mitchell Evans",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"ryan fitzgerald": {
+"name": "Ryan Fitzgerald",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"stone forsythe": {
+"name": "Stone Forsythe",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"luke fortner": {
+"name": "Luke Fortner",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"feleipe franks": {
+"name": "Feleipe Franks",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"monroe freeling": {
+"name": "Monroe Freeling",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"trevis gipson": {
+"name": "Trevis Gipson",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"aaron hall": {
+"name": "Aaron Hall",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"sam hecht": {
+"name": "Sam Hecht",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"chuba hubbard": {
+"name": "Chuba Hubbard",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"robert hunt": {
+"name": "Robert Hunt",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"lee hunter": {
+"name": "Lee Hunter",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"thomas incoom": {
+"name": "Thomas Incoom",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"mike jackson": {
+"name": "Mike Jackson",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"jj jansen": {
+"name": "JJ Jansen",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"patrick jones ii": {
+"name": "Patrick Jones II",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"haynes king": {
+"name": "Haynes King",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"jackson kuwatch": {
+"name": "Jackson Kuwatch",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"will lee iii": {
+"name": "Will Lee III",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"xavier legette": {
+"name": "Xavier Legette",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"damien lewis": {
+"name": "Damien Lewis",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"devin lloyd": {
+"name": "Devin Lloyd",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi",
+"alts": [
+{
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"bam martin-scott": {
+"name": "Bam Martin-Scott",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"sam martin": {
+"name": "Sam Martin",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"tetairoa mcmillan": {
+"name": "Tetairoa McMillan",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"john metchie iii": {
+"name": "John Metchie III",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"tre'von moehrig": {
+"name": "Tre'von Moehrig",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"bobby okereke": {
+"name": "Bobby Okereke",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"jaelan phillips": {
+"name": "Jaelan Phillips",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"kenny pickett": {
+"name": "Kenny Pickett",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"lathan ransom": {
+"name": "Lathan Ransom",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"ja'tavion sanders": {
+"name": "Ja'Tavion Sanders",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"nick scott": {
+"name": "Nick Scott",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"torricelli simpkins iii": {
+"name": "Torricelli Simpkins III",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"chau smith-wade": {
+"name": "Chau Smith-Wade",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"brycen tremayne": {
+"name": "Brycen Tremayne",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"tommy tremble": {
+"name": "Tommy Tremble",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"anthony tyus iii": {
+"name": "Anthony Tyus III",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"princely umanmielen": {
+"name": "Princely Umanmielen",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"rasheed walker": {
+"name": "Rasheed Walker",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"darren waller": {
+"name": "Darren Waller",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"tershawn wharton": {
+"name": "Tershawn Wharton",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"zakee wheatley": {
+"name": "Zakee Wheatley",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"marco wilson": {
+"name": "Marco Wilson",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"bryce young": {
+"name": "Bryce Young",
+"team": "Carolina Panthers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"will anderson jr.": {
+"name": "Will Anderson Jr.",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"jake andrews": {
+"name": "Jake Andrews",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"reed blankenship": {
+"name": "Reed Blankenship",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi",
+"alts": [
+{
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"kayshon boutte": {
+"name": "Kayshon Boutte",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"austin brinkman": {
+"name": "Austin Brinkman",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"evan brown": {
+"name": "Evan Brown",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"trent brown": {
+"name": "Trent Brown",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"calen bullock": {
+"name": "Calen Bullock",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jadeveon clowney": {
+"name": "Jadeveon Clowney",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"nico collins": {
+"name": "Nico Collins",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"tank dell": {
+"name": "Tank Dell",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"emari demercado": {
+"name": "Emari Demercado",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"aireontae ersery": {
+"name": "Aireontae Ersery",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"ka'imi fairbairn": {
+"name": "Ka'imi Fairbairn",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"blake fisher": {
+"name": "Blake Fisher",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"logan hall": {
+"name": "Logan Hall",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"jake hansen": {
+"name": "Jake Hansen",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"marvin harrison jr.": {
+"name": "Marvin Harrison Jr.",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"jake hummel": {
+"name": "Jake Hummel",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"danielle hunter": {
+"name": "Danielle Hunter",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"xavier hutchinson": {
+"name": "Xavier Hutchinson",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"ed ingram": {
+"name": "Ed Ingram",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"naquan jones": {
+"name": "Naquan Jones",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"brevin jordan": {
+"name": "Brevin Jordan",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"marlin klein": {
+"name": "Marlin Klein",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"kai kroeger": {
+"name": "Kai Kroeger",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"kamari lassiter": {
+"name": "Kamari Lassiter",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"woody marks": {
+"name": "Woody Marks",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kayden mcdonald": {
+"name": "Kayden McDonald",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"davis mills": {
+"name": "Davis Mills",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"david montgomery": {
+"name": "David Montgomery",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi",
+"alts": [
+{
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"foster moreau": {
+"name": "Foster Moreau",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"febechi nwaiwu": {
+"name": "Febechi Nwaiwu",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"jalen pitre": {
+"name": "Jalen Pitre",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"kamari ramsey": {
+"name": "Kamari Ramsey",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"sheldon rankins": {
+"name": "Sheldon Rankins",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"nikko remigio": {
+"name": "Nikko Remigio",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"dominique robinson": {
+"name": "Dominique Robinson",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"keylan rutledge": {
+"name": "Keylan Rutledge",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"dalton schultz": {
+"name": "Dalton Schultz",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"braden smith": {
+"name": "Braden Smith",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jaylin smith": {
+"name": "Jaylin Smith",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"tremon smith": {
+"name": "Tremon Smith",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"m.j. stewart": {
+"name": "M.J. Stewart",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"derek stingley jr.": {
+"name": "Derek Stingley Jr.",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"cade stover": {
+"name": "Cade Stover",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"c.j. stroud": {
+"name": "C.J. Stroud",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"wyatt teller": {
+"name": "Wyatt Teller",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi",
+"alts": [
+{
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"nate thomas": {
+"name": "Nate Thomas",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"henry to'oto'o": {
+"name": "Henry To'oTo'o",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"tommy togiai": {
+"name": "Tommy Togiai",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"wade woodaz": {
+"name": "Wade Woodaz",
+"team": "Houston Texans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"adetomiwa adebawore": {
+"name": "Adetomiwa Adebawore",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"austin ajiake": {
+"name": "Austin Ajiake",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"cj allen": {
+"name": "CJ Allen",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"bryce boettcher": {
+"name": "Bryce Boettcher",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"tanor bortolini": {
+"name": "Tanor Bortolini",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"pharaoh brown": {
+"name": "Pharaoh Brown",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"shane buechele": {
+"name": "Shane Buechele",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"deion burks": {
+"name": "Deion Burks",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"cam bynum": {
+"name": "Cam Bynum",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"tahj chambers": {
+"name": "Tahj Chambers",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"ashton dulin": {
+"name": "Ashton Dulin",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"johnathan edwards": {
+"name": "Johnathan Edwards",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"jalen farmer": {
+"name": "Jalen Farmer",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"sauce gardner": {
+"name": "Sauce Gardner",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"dj giddens": {
+"name": "DJ Giddens",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kevin givens": {
+"name": "Kevin Givens",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"matt goncalves": {
+"name": "Matt Goncalves",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"anthony gould": {
+"name": "Anthony Gould",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"george gumbs jr.": {
+"name": "George Gumbs Jr.",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"kapena gushiken": {
+"name": "Kapena Gushiken",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"aj haulcy": {
+"name": "AJ Haulcy",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"arden key": {
+"name": "Arden Key",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"laiatu latu": {
+"name": "Laiatu Latu",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"carl lawson": {
+"name": "Carl Lawson",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"riley leonard": {
+"name": "Riley Leonard",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"will mallory": {
+"name": "Will Mallory",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"seth mcgowan": {
+"name": "Seth McGowan",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"wanya morris": {
+"name": "Wanya Morris",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"drew ogletree": {
+"name": "Drew Ogletree",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jonathan owens": {
+"name": "Jonathan Owens",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"bernhard raimann": {
+"name": "Bernhard Raimann",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"luke rhodes": {
+"name": "Luke Rhodes",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"anthony richardson sr.": {
+"name": "Anthony Richardson Sr.",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"rigoberto sanchez": {
+"name": "Rigoberto Sanchez",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"spencer shrader": {
+"name": "Spencer Shrader",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"tim smith": {
+"name": "Tim Smith",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"grover stewart": {
+"name": "Grover Stewart",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"cam taylor-britt": {
+"name": "Cam Taylor-Britt",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"jonathan taylor": {
+"name": "Jonathan Taylor",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"luke tenuta": {
+"name": "Luke Tenuta",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jerry tillery": {
+"name": "Jerry Tillery",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"jalen travis": {
+"name": "Jalen Travis",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"laquon treadwell": {
+"name": "Laquon Treadwell",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"dalton tucker": {
+"name": "Dalton Tucker",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"jaylahn tuimoloau": {
+"name": "Jaylahn Tuimoloau",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"sedrick van pran-granger": {
+"name": "Sedrick Van Pran-Granger",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"justin walley": {
+"name": "Justin Walley",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"charvarius ward": {
+"name": "Charvarius Ward",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"tyler warren": {
+"name": "Tyler Warren",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"quez watkins": {
+"name": "Quez Watkins",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"west weeks": {
+"name": "West Weeks",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"nick westbrook-ikhine": {
+"name": "Nick Westbrook-Ikhine",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"hunter wohler": {
+"name": "Hunter Wohler",
+"team": "Indianapolis Colts",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"joe alt": {
+"name": "Joe Alt",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"kayode awosika": {
+"name": "Kayode Awosika",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"nick barrett": {
+"name": "Nick Barrett",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"travis burke": {
+"name": "Travis Burke",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jamaree caldwell": {
+"name": "Jamaree Caldwell",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"derius davis": {
+"name": "Derius Davis",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"cameron dicker": {
+"name": "Cameron Dicker",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"bud dupree": {
+"name": "Bud Dupree",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"troy dye": {
+"name": "Troy Dye",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"justin eboigbe": {
+"name": "Justin Eboigbe",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"oronde gadsden": {
+"name": "Oronde Gadsden",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"omarion hampton": {
+"name": "Omarion Hampton",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"alex harkey": {
+"name": "Alex Harkey",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"tre' harris": {
+"name": "Tre' Harris",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"josh harris": {
+"name": "Josh Harris",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"cam hart": {
+"name": "Cam Hart",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"daiyan henley": {
+"name": "Daiyan Henley",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"justin herbert": {
+"name": "Justin Herbert",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"donte jackson": {
+"name": "Donte Jackson",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"tony jefferson": {
+"name": "Tony Jefferson",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"quentin johnston": {
+"name": "Quentin Johnston",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"charlie kolar": {
+"name": "Charlie Kolar",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"keandre lambert-smith": {
+"name": "KeAndre Lambert-Smith",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"deane leonard": {
+"name": "Deane Leonard",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"khalil mack": {
+"name": "Khalil Mack",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"scott matlock": {
+"name": "Scott Matlock",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "FB",
+"src": "resmi"
+},
+"ladd mcconkey": {
+"name": "Ladd McConkey",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"jaleel mclaughlin": {
+"name": "Jaleel McLaughlin",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"akheem mesidor": {
+"name": "Akheem Mesidor",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"rj mickens": {
+"name": "RJ Mickens",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"keaton mitchell": {
+"name": "Keaton Mitchell",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"elijah molden": {
+"name": "Elijah Molden",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"caleb murphy": {
+"name": "Caleb Murphy",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"david njoku": {
+"name": "David Njoku",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi",
+"alts": [
+{
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"denzel perryman": {
+"name": "Denzel Perryman",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"del'shawn phillips": {
+"name": "Del'Shawn Phillips",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"jk scott": {
+"name": "JK Scott",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"rodney shelley": {
+"name": "Rodney Shelley",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"jake slaughter": {
+"name": "Jake Slaughter",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"genesis smith": {
+"name": "Genesis Smith",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jacob spomer": {
+"name": "Jacob Spomer",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"tarheeb still": {
+"name": "Tarheeb Still",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"cole strange": {
+"name": "Cole Strange",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"teair tart": {
+"name": "Teair Tart",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"logan taylor": {
+"name": "Logan Taylor",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"brenen thompson": {
+"name": "Brenen Thompson",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"dalvin tomlinson": {
+"name": "Dalvin Tomlinson",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi",
+"alts": [
+{
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"tuli tuipulotu": {
+"name": "Tuli Tuipulotu",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"dj uiagalelei": {
+"name": "DJ Uiagalelei",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"kimani vidal": {
+"name": "Kimani Vidal",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"marlowe wax": {
+"name": "Marlowe Wax",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"kendall williamson": {
+"name": "Kendall Williamson",
+"team": "Los Angeles Chargers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"tucker addington": {
+"name": "Tucker Addington",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"kaytron allen": {
+"name": "Kaytron Allen",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"zayne anderson": {
+"name": "Zayne Anderson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"darrell baker jr.": {
+"name": "Darrell Baker Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"chris bell": {
+"name": "Chris Bell",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"juju brents": {
+"name": "JuJu Brents",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"aaron brewer": {
+"name": "Aaron Brewer",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"jordyn brooks": {
+"name": "Jordyn Brooks",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"jack browning": {
+"name": "Jack Browning",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"kevin coleman jr.": {
+"name": "Kevin Coleman Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"brady cook": {
+"name": "Brady Cook",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"keith cooper jr.": {
+"name": "Keith Cooper Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"marcellas dial jr.": {
+"name": "Marcellas Dial Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"caleb douglas": {
+"name": "Caleb Douglas",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"greg dulcich": {
+"name": "Greg Dulcich",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"willie gay jr.": {
+"name": "Willie Gay Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"chukwuebuka godrick": {
+"name": "Chukwuebuka Godrick",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"ollie gordon ii": {
+"name": "Ollie Gordon II",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kenneth grant": {
+"name": "Kenneth Grant",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"christian haynes": {
+"name": "Christian Haynes",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"dj herman": {
+"name": "DJ Herman",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "FB",
+"src": "resmi"
+},
+"malik herring": {
+"name": "Malik Herring",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"austin jackson": {
+"name": "Austin Jackson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jordan jefferson": {
+"name": "Jordan Jefferson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"chris johnson": {
+"name": "Chris Johnson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"justin joly": {
+"name": "Justin Joly",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"will kacmarek": {
+"name": "Will Kacmarek",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jarrett kingston": {
+"name": "Jarrett Kingston",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"kyle louis": {
+"name": "Kyle Louis",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jason marshall jr.": {
+"name": "Jason Marshall Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"kyle mccord": {
+"name": "Kyle McCord",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"rodney mcgraw": {
+"name": "Rodney McGraw",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"andrew meyer": {
+"name": "Andrew Meyer",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"patrick paul": {
+"name": "Patrick Paul",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"bradley pinion": {
+"name": "Bradley Pinion",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"kadyn proctor": {
+"name": "Kadyn Proctor",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"chop robinson": {
+"name": "Chop Robinson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"jacob rodriguez": {
+"name": "Jacob Rodriguez",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"jonah savaiinaea": {
+"name": "Jonah Savaiinaea",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"jaylin simpson": {
+"name": "Jaylin Simpson",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"michael taaffe": {
+"name": "Michael Taaffe",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jalen tolbert": {
+"name": "Jalen Tolbert",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"dante trader jr.": {
+"name": "Dante Trader Jr.",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"seydou traore": {
+"name": "Seydou Traore",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"josh uche": {
+"name": "Josh Uche",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"caedan wallace": {
+"name": "Caedan Wallace",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"eric watts": {
+"name": "Eric Watts",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"jared wayne": {
+"name": "Jared Wayne",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"julius wood": {
+"name": "Julius Wood",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jackson woodard": {
+"name": "Jackson Woodard",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "ILB",
+"src": "resmi"
+},
+"jaylen wright": {
+"name": "Jaylen Wright",
+"team": "Miami Dolphins",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kelvin banks jr.": {
+"name": "Kelvin Banks Jr.",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"julian blackmon": {
+"name": "Julian Blackmon",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"khristian boyd": {
+"name": "Khristian Boyd",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"vernon broughton": {
+"name": "Vernon Broughton",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"barion brown": {
+"name": "Barion Brown",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"oscar delp": {
+"name": "Oscar Delp",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"cj donaldson": {
+"name": "CJ Donaldson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"david edwards": {
+"name": "David Edwards",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"kaden elliss": {
+"name": "Kaden Elliss",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"martin emerson jr.": {
+"name": "Martin Emerson Jr.",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"audric estime": {
+"name": "Audric Estime",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"travis etienne jr.": {
+"name": "Travis Etienne Jr.",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi",
+"alts": [
+{
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"noah fant": {
+"name": "Noah Fant",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jaylan ford": {
+"name": "Jaylan Ford",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"taliese fuaga": {
+"name": "Taliese Fuaga",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"carl granderson": {
+"name": "Carl Granderson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"jordan howden": {
+"name": "Jordan Howden",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"anfernee jennings": {
+"name": "Anfernee Jennings",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"juwan johnson": {
+"name": "Juwan Johnson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"cameron jordan": {
+"name": "Cameron Jordan",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"alvin kamara": {
+"name": "Alvin Kamara",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"easton kilty": {
+"name": "Easton Kilty",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"bryce lance": {
+"name": "Bryce Lance",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"erik mccoy": {
+"name": "Erik McCoy",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"kool-aid mckinstry": {
+"name": "Kool-Aid McKinstry",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"mason murphy": {
+"name": "Mason Murphy",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"chris olave": {
+"name": "Chris Olave",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"spencer rattler": {
+"name": "Spencer Rattler",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"mike reid": {
+"name": "Mike Reid",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"asim richards": {
+"name": "Asim Richards",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"decamerion richardson": {
+"name": "Decamerion Richardson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"john ridgeway iii": {
+"name": "John Ridgeway III",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"quincy riley": {
+"name": "Quincy Riley",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"cesar ruiz": {
+"name": "Cesar Ruiz",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"chris rumph ii": {
+"name": "Chris Rumph II",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"jonas sanker": {
+"name": "Jonas Sanker",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"nathan shepherd": {
+"name": "Nathan Shepherd",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"william sherman": {
+"name": "William Sherman",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"tyler shough": {
+"name": "Tyler Shough",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"charlie smyth": {
+"name": "Charlie Smyth",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"isaiah stalbird": {
+"name": "Isaiah Stalbird",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"danny stutsman": {
+"name": "Danny Stutsman",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"lorenzo styles": {
+"name": "Lorenzo Styles",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"jordyn tyson": {
+"name": "Jordyn Tyson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"devaughn vele": {
+"name": "Devaughn Vele",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"treyton welch": {
+"name": "Treyton Welch",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"pete werner": {
+"name": "Pete Werner",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"tyree wilson": {
+"name": "Tyree Wilson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"zach wilson": {
+"name": "Zach Wilson",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"zach wood": {
+"name": "Zach Wood",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"colby wooden": {
+"name": "Colby Wooden",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"jeremiah wright": {
+"name": "Jeremiah Wright",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"ryan wright": {
+"name": "Ryan Wright",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"chase young": {
+"name": "Chase Young",
+"team": "New Orleans Saints",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"braelon allen": {
+"name": "Braelon Allen",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"david bailey": {
+"name": "David Bailey",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"andrew beck": {
+"name": "Andrew Beck",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "FB",
+"src": "resmi"
+},
+"dane belton": {
+"name": "Dane Belton",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"jowon briggs": {
+"name": "Jowon Briggs",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"jarvis brownlee jr.": {
+"name": "Jarvis Brownlee Jr.",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"omar cooper jr.": {
+"name": "Omar Cooper Jr.",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"demario davis": {
+"name": "Demario Davis",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"isaiah davis": {
+"name": "Isaiah Davis",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kingsley enagbare": {
+"name": "Kingsley Enagbare",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"olu fashanu": {
+"name": "Olu Fashanu",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"minkah fitzpatrick": {
+"name": "Minkah Fitzpatrick",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"blake freeland": {
+"name": "Blake Freeland",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"breece hall": {
+"name": "Breece Hall",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"jack heflin": {
+"name": "Jack Heflin",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"thomas hennessy": {
+"name": "Thomas Hennessy",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"darrell jackson jr.": {
+"name": "Darrell Jackson Jr.",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"jaden keller": {
+"name": "Jaden Keller",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"cade klubnik": {
+"name": "Cade Klubnik",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"nate lynn": {
+"name": "Nate Lynn",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"malik mcclain": {
+"name": "Malik McClain",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"will mcdonald iv": {
+"name": "Will McDonald IV",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"austin mcnamara": {
+"name": "Austin McNamara",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"armand membou": {
+"name": "Armand Membou",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "OT",
+"src": "resmi"
+},
+"jordan meredith": {
+"name": "Jordan Meredith",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"adonai mitchell": {
+"name": "Adonai Mitchell",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"malachi moore": {
+"name": "Malachi Moore",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"josh myers": {
+"name": "Josh Myers",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"kene nwangwu": {
+"name": "Kene Nwangwu",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"chukwuma okorafor": {
+"name": "Chukwuma Okorafor",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"joseph ossai": {
+"name": "Joseph Ossai",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "EDGE",
+"src": "resmi"
+},
+"dylan parham": {
+"name": "Dylan Parham",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "OL",
+"src": "resmi"
+},
+"tim patrick": {
+"name": "Tim Patrick",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"vj payne": {
+"name": "VJ Payne",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"harrison phillips": {
+"name": "Harrison Phillips",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"d'angelo ponds": {
+"name": "D'Angelo Ponds",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"troy reeder": {
+"name": "Troy Reeder",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"jeremy ruckert": {
+"name": "Jeremy Ruckert",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"kenyon sadiq": {
+"name": "Kenyon Sadiq",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jason sanders": {
+"name": "Jason Sanders",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"jamien sherwood": {
+"name": "Jamien Sherwood",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"geno smith": {
+"name": "Geno Smith",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"brandon stephens": {
+"name": "Brandon Stephens",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"qwan'tez stiggers": {
+"name": "Qwan'tez Stiggers",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"t'vondre sweat": {
+"name": "T'Vondre Sweat",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"mason taylor": {
+"name": "Mason Taylor",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"azareye'h thomas": {
+"name": "Azareye'h Thomas",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"joe tippmann": {
+"name": "Joe Tippmann",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"trevin wallace": {
+"name": "Trevin Wallace",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"isaiah williams": {
+"name": "Isaiah Williams",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"garrett wilson": {
+"name": "Garrett Wilson",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"jelani woods": {
+"name": "Jelani Woods",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"nahshon wright": {
+"name": "Nahshon Wright",
+"team": "New York Jets",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"alex anzalone": {
+"name": "Alex Anzalone",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"rueben bain jr.": {
+"name": "Rueben Bain Jr.",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"graham barton": {
+"name": "Graham Barton",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"ben bredeson": {
+"name": "Ben Bredeson",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"demonte capehart": {
+"name": "DeMonte Capehart",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"benjamin chukwuma": {
+"name": "Benjamin Chukwuma",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jalon daniels": {
+"name": "Jalon Daniels",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"evan deckers": {
+"name": "Evan Deckers",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"sirvocea dennis": {
+"name": "SirVocea Dennis",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"yaya diaby": {
+"name": "Yaya Diaby",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"riley dixon": {
+"name": "Riley Dixon",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"payne durham": {
+"name": "Payne Durham",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"emeka egbuka": {
+"name": "Emeka Egbuka",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"dan feeney": {
+"name": "Dan Feeney",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"kenny gainwell": {
+"name": "Kenny Gainwell",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"ayden garnes": {
+"name": "Ayden Garnes",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"chris godwin jr.": {
+"name": "Chris Godwin Jr.",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"luke goedeke": {
+"name": "Luke Goedeke",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"ted hurst iii": {
+"name": "Ted Hurst III",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"bucky irving": {
+"name": "Bucky Irving",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"kameron johnson": {
+"name": "Kameron Johnson",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"tez johnson": {
+"name": "Tez Johnson",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"calijah kancey": {
+"name": "Calijah Kancey",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"trevor keegan": {
+"name": "Trevor Keegan",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"ko kieft": {
+"name": "Ko Kieft",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"miles killebrew": {
+"name": "Miles Killebrew",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"kevin knowles": {
+"name": "Kevin Knowles",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"cody mauch": {
+"name": "Cody Mauch",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"baker mayfield": {
+"name": "Baker Mayfield",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"zyon mccollum": {
+"name": "Zyon McCollum",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"chase mclaughlin": {
+"name": "Chase McLaughlin",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"ifeatu melifonwu": {
+"name": "Ifeatu Melifonwu",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"al-quadin muhammad": {
+"name": "Al-Quadin Muhammad",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"anthony nelson": {
+"name": "Anthony Nelson",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"rakeem nunez-roches": {
+"name": "Rakeem Nunez-Roches",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"cade otton": {
+"name": "Cade Otton",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jacob parrish": {
+"name": "Jacob Parrish",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"elijah roberts": {
+"name": "Elijah Roberts",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"a'shawn robinson": {
+"name": "A'Shawn Robinson",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"christian rozeboom": {
+"name": "Christian Rozeboom",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"billy schrauth": {
+"name": "Billy Schrauth",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"keionte scott": {
+"name": "Keionte Scott",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DB",
+"src": "resmi"
+},
+"bauer sharp": {
+"name": "Bauer Sharp",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"elijah simmons": {
+"name": "Elijah Simmons",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"justin skule": {
+"name": "Justin Skule",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"tykee smith": {
+"name": "Tykee Smith",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"easton stick": {
+"name": "Easton Stick",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"josiah trotter": {
+"name": "Josiah Trotter",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"sean tucker": {
+"name": "Sean Tucker",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"vita vea": {
+"name": "Vita Vea",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "NT",
+"src": "resmi"
+},
+"david walker": {
+"name": "David Walker",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "OLB",
+"src": "resmi"
+},
+"antoine winfield jr.": {
+"name": "Antoine Winfield Jr.",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"tristan wirfs": {
+"name": "Tristan Wirfs",
+"team": "Tampa Bay Buccaneers",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"tony adams": {
+"name": "Tony Adams",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"elic ayomanor": {
+"name": "Elic Ayomanor",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"cody barton": {
+"name": "Cody Barton",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"daniel bellinger": {
+"name": "Daniel Bellinger",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"terrell burgess": {
+"name": "Terrell Burgess",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"julius chestnut": {
+"name": "Julius Chestnut",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"pat coogan": {
+"name": "Pat Coogan",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"morgan cox": {
+"name": "Morgan Cox",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LS",
+"src": "resmi"
+},
+"brandon crenshaw-dickson": {
+"name": "Brandon Crenshaw-Dickson",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"garrett dellinger": {
+"name": "Garrett Dellinger",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"mohamoud diabate": {
+"name": "Mohamoud Diabate",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"chimere dike": {
+"name": "Chimere Dike",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"keldric faulk": {
+"name": "Keldric Faulk",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"cor'dale flott": {
+"name": "Cor'Dale Flott",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"john franklin-myers": {
+"name": "John Franklin-Myers",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DL",
+"src": "resmi"
+},
+"kylen granson": {
+"name": "Kylen Granson",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"cedric gray": {
+"name": "Cedric Gray",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"marcus harris": {
+"name": "Marcus Harris",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"gunnar helm": {
+"name": "Gunnar Helm",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"anthony hill jr.": {
+"name": "Anthony Hill Jr.",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"timmy horne": {
+"name": "Timmy Horne",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"james hudson iii": {
+"name": "James Hudson III",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jermaine johnson ii": {
+"name": "Jermaine Johnson II",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"jaylon jones": {
+"name": "Jaylon Jones",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"truman jones": {
+"name": "Truman Jones",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"jc latham": {
+"name": "JC Latham",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"jonah laulu": {
+"name": "Jonah Laulu",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi",
+"alts": [
+{
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"atonio mafi": {
+"name": "Atonio Mafi",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"jackie marshall": {
+"name": "Jackie Marshall",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"david martin-robinson": {
+"name": "David Martin-Robinson",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "TE",
+"src": "resmi"
+},
+"jacob martin": {
+"name": "Jacob Martin",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"dorian mausi": {
+"name": "Dorian Mausi",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "LB",
+"src": "resmi"
+},
+"dan moore jr.": {
+"name": "Dan Moore Jr.",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "T",
+"src": "resmi"
+},
+"thomas morstead": {
+"name": "Thomas Morstead",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "P",
+"src": "resmi"
+},
+"oluwafemi oladejo": {
+"name": "Oluwafemi Oladejo",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DE",
+"src": "resmi"
+},
+"isaiah oliver": {
+"name": "Isaiah Oliver",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"tony pollard": {
+"name": "Tony Pollard",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"xavier restrepo": {
+"name": "Xavier Restrepo",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"calvin ridley": {
+"name": "Calvin Ridley",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"micah robinson": {
+"name": "Micah Robinson",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"austin schlottmann": {
+"name": "Austin Schlottmann",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "C",
+"src": "resmi"
+},
+"nick singleton": {
+"name": "Nick Singleton",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "RB",
+"src": "resmi"
+},
+"joey slye": {
+"name": "Joey Slye",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "K",
+"src": "resmi"
+},
+"nazir stackhouse": {
+"name": "Nazir Stackhouse",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"carnell tate": {
+"name": "Carnell Tate",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "WR",
+"src": "resmi"
+},
+"alontae taylor": {
+"name": "Alontae Taylor",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"solomon thomas": {
+"name": "Solomon Thomas",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "DT",
+"src": "resmi"
+},
+"corey thornton": {
+"name": "Corey Thornton",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"mitchell trubisky": {
+"name": "Mitchell Trubisky",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"cam ward": {
+"name": "Cam Ward",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "QB",
+"src": "resmi"
+},
+"joshua williams": {
+"name": "Joshua Williams",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "CB",
+"src": "resmi"
+},
+"kevin winston jr.": {
+"name": "Kevin Winston Jr.",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "S",
+"src": "resmi"
+},
+"chandler zavala": {
+"name": "Chandler Zavala",
+"team": "Tennessee Titans",
+"league": "NFL",
+"pos": "G",
+"src": "resmi"
+},
+"jalen brunson": {
+"name": "Jalen Brunson",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"karl-anthony towns": {
+"name": "Karl-Anthony Towns",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"og anunoby": {
+"name": "OG Anunoby",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"mikal bridges": {
+"name": "Mikal Bridges",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"josh hart": {
+"name": "Josh Hart",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"miles mcbride": {
+"name": "Miles McBride",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"andre drummond": {
+"name": "Andre Drummond",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"jordan clarkson": {
+"name": "Jordan Clarkson",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"landry shamet": {
+"name": "Landry Shamet",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"jose alvarado": {
+"name": "Jose Alvarado",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"tyler kolek": {
+"name": "Tyler Kolek",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"pacome dadiet": {
+"name": "Pacome Dadiet",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"mohamed diawara": {
+"name": "Mohamed Diawara",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"mike brown": {
+"name": "Mike Brown",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"leon rose": {
+"name": "Leon Rose",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"james dolan": {
+"name": "James Dolan",
+"team": "New York Knicks",
+"league": "NBA",
+"src": "kanal"
+},
+"faizon brandon": {
+"name": "Faizon Brandon",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"george macintyre": {
+"name": "George MacIntyre",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan staub": {
+"name": "Ryan Staub",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"desean bishop": {
+"name": "DeSean Bishop",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"daune morris": {
+"name": "Daune Morris",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"javin gordon": {
+"name": "Javin Gordon",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"mike matthews": {
+"name": "Mike Matthews",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"braylon staley": {
+"name": "Braylon Staley",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"radarious jackson": {
+"name": "Radarious Jackson",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"dasaahn brame": {
+"name": "DaSaahn Brame",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"drake martinez": {
+"name": "Drake Martinez",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"qua moss": {
+"name": "Qua Moss",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"josh heupel": {
+"name": "Josh Heupel",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"joey halzle": {
+"name": "Joey Halzle",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"jim knowles": {
+"name": "Jim Knowles",
+"team": "Tennessee Volunteers",
+"league": "NCAA",
+"src": "kanal"
+},
+"gunner stockton": {
+"name": "Gunner Stockton",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan puglisi": {
+"name": "Ryan Puglisi",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan montgomery": {
+"name": "Ryan Montgomery",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"nate frazier": {
+"name": "Nate Frazier",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"chauncey bowens": {
+"name": "Chauncey Bowens",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"dante dowdell": {
+"name": "Dante Dowdell",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"isiah canion": {
+"name": "Isiah Canion",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"london humphreys": {
+"name": "London Humphreys",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"talyn taylor": {
+"name": "Talyn Taylor",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"sacovie white-helton": {
+"name": "Sacovie White-Helton",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"cj wiley": {
+"name": "CJ Wiley",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"thomas blackshear": {
+"name": "Thomas Blackshear",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"kaiden prothro": {
+"name": "Kaiden Prothro",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"lawson luckie": {
+"name": "Lawson Luckie",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"jaden reddell": {
+"name": "Jaden Reddell",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"earnest greene iii": {
+"name": "Earnest Greene III",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"dontrell glover": {
+"name": "Dontrell Glover",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"drew bobo": {
+"name": "Drew Bobo",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"zykie helton": {
+"name": "Zykie Helton",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"juan gaston": {
+"name": "Juan Gaston",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"elijah griffin": {
+"name": "Elijah Griffin",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"gabe harris jr.": {
+"name": "Gabe Harris Jr.",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"joseph jonah-ajonye": {
+"name": "Joseph Jonah-Ajonye",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"jordan hall": {
+"name": "Jordan Hall",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"nnamdi ogboko": {
+"name": "Nnamdi Ogboko",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"raylen wilson": {
+"name": "Raylen Wilson",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"justin williams": {
+"name": "Justin Williams",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"amaris williams": {
+"name": "Amaris Williams",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"chris cole": {
+"name": "Chris Cole",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"zayden walker": {
+"name": "Zayden Walker",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"ellis robinson iv": {
+"name": "Ellis Robinson IV",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"kj bolden": {
+"name": "KJ Bolden",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"jontae gilbert": {
+"name": "Jontae Gilbert",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"khalil barnes": {
+"name": "Khalil Barnes",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"zion branch": {
+"name": "Zion Branch",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"daniel okonkwo": {
+"name": "Daniel Okonkwo",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"peyton woodring": {
+"name": "Peyton Woodring",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"kirby smart": {
+"name": "Kirby Smart",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"mike bobo": {
+"name": "Mike Bobo",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"glenn schumann": {
+"name": "Glenn Schumann",
+"team": "Georgia Bulldogs",
+"league": "NCAA",
+"src": "kanal"
+},
+"arch manning": {
+"name": "Arch Manning",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"mj morris": {
+"name": "MJ Morris",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"hollywood smothers": {
+"name": "Hollywood Smothers",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"raleek brown": {
+"name": "Raleek Brown",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"derrek cooper": {
+"name": "Derrek Cooper",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"james simon": {
+"name": "James Simon",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan wingo": {
+"name": "Ryan Wingo",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"emmett mosley": {
+"name": "Emmett Mosley",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"cam coleman": {
+"name": "Cam Coleman",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"sterling berkhalter": {
+"name": "Sterling Berkhalter",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan niblett": {
+"name": "Ryan Niblett",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"trevor goosby": {
+"name": "Trevor Goosby",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"connor robertson": {
+"name": "Connor Robertson",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"brandon baker": {
+"name": "Brandon Baker",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"laurance seymore": {
+"name": "Laurance Seymore",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"melvin siani": {
+"name": "Melvin Siani",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"colin simmons": {
+"name": "Colin Simmons",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"hero kanu": {
+"name": "Hero Kanu",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"alex january": {
+"name": "Alex January",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"rasheem biles": {
+"name": "Rasheem Biles",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"jelani mcdonald": {
+"name": "Jelani McDonald",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"graceson littleton": {
+"name": "Graceson Littleton",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"gianni spetic": {
+"name": "Gianni Spetic",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"steve sarkisian": {
+"name": "Steve Sarkisian",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"kyle flood": {
+"name": "Kyle Flood",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"will muschamp": {
+"name": "Will Muschamp",
+"team": "Texas Longhorns",
+"league": "NCAA",
+"src": "kanal"
+},
+"trevor lawrence": {
+"name": "Trevor Lawrence",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"quinn ewers": {
+"name": "Quinn Ewers",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"bhayshul tuten": {
+"name": "Bhayshul Tuten",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"lequint allen jr.": {
+"name": "LeQuint Allen Jr.",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"ameer abdullah": {
+"name": "Ameer Abdullah",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"brian thomas jr.": {
+"name": "Brian Thomas Jr.",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"travis hunter": {
+"name": "Travis Hunter",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"jakobi meyers": {
+"name": "Jakobi Meyers",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"parker washington": {
+"name": "Parker Washington",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"dyami brown": {
+"name": "Dyami Brown",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"brenton strange": {
+"name": "Brenton Strange",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"nate boerkircher": {
+"name": "Nate Boerkircher",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"walker little": {
+"name": "Walker Little",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"anton harrison": {
+"name": "Anton Harrison",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"robert hainsey": {
+"name": "Robert Hainsey",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"ezra cleveland": {
+"name": "Ezra Cleveland",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"patrick mekari": {
+"name": "Patrick Mekari",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"wyatt milum": {
+"name": "Wyatt Milum",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"daniel faalele": {
+"name": "Daniel Faalele",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"travon walker": {
+"name": "Travon Walker",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"josh hines-allen": {
+"name": "Josh Hines-Allen",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"arik armstead": {
+"name": "Arik Armstead",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"ruke orhorhoro": {
+"name": "Ruke Orhorhoro",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"albert regis": {
+"name": "Albert Regis",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"dennis gardeck": {
+"name": "Dennis Gardeck",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"foyesade oluokun": {
+"name": "Foyesade Oluokun",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"ventrell miller": {
+"name": "Ventrell Miller",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"jahlani tavai": {
+"name": "Jahlani Tavai",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"jourdan lewis": {
+"name": "Jourdan Lewis",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"tyson campbell": {
+"name": "Tyson Campbell",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"jarrian jones": {
+"name": "Jarrian Jones",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"montaric brown": {
+"name": "Montaric Brown",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"jessie bates iii": {
+"name": "Jessie Bates III",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"antonio johnson": {
+"name": "Antonio Johnson",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"cam little": {
+"name": "Cam Little",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"liam coen": {
+"name": "Liam Coen",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"james gladstone": {
+"name": "James Gladstone",
+"team": "Jacksonville Jaguars",
+"league": "NFL",
+"src": "kanal"
+},
+"caleb williams": {
+"name": "Caleb Williams",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"tyson bagent": {
+"name": "Tyson Bagent",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"case keenum": {
+"name": "Case Keenum",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"d'andre swift": {
+"name": "D'Andre Swift",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"kyle monangai": {
+"name": "Kyle Monangai",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"roschon johnson": {
+"name": "Roschon Johnson",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"rome odunze": {
+"name": "Rome Odunze",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"luther burden iii": {
+"name": "Luther Burden III",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"kalif raymond": {
+"name": "Kalif Raymond",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"colston loveland": {
+"name": "Colston Loveland",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"cole kmet": {
+"name": "Cole Kmet",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"darnell wright": {
+"name": "Darnell Wright",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"braxton jones": {
+"name": "Braxton Jones",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"joe thuney": {
+"name": "Joe Thuney",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"jonah jackson": {
+"name": "Jonah Jackson",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"garrett bradbury": {
+"name": "Garrett Bradbury",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"ozzy trapilo": {
+"name": "Ozzy Trapilo",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"montez sweat": {
+"name": "Montez Sweat",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"grady jarrett": {
+"name": "Grady Jarrett",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"jeffery simmons": {
+"name": "Jeffery Simmons",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"shemar turner": {
+"name": "Shemar Turner",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"austin booker": {
+"name": "Austin Booker",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"dayo odeyingbo": {
+"name": "Dayo Odeyingbo",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"neville gallimore": {
+"name": "Neville Gallimore",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"t.j. edwards": {
+"name": "T.J. Edwards",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"tremaine edmunds": {
+"name": "Tremaine Edmunds",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"devin bush": {
+"name": "Devin Bush",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"noah sewell": {
+"name": "Noah Sewell",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"jack sanborn": {
+"name": "Jack Sanborn",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylon johnson": {
+"name": "Jaylon Johnson",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"kyler gordon": {
+"name": "Kyler Gordon",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"tyrique stevenson sr.": {
+"name": "Tyrique Stevenson Sr.",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"dillon thieneman": {
+"name": "Dillon Thieneman",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"coby bryant": {
+"name": "Coby Bryant",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"elijah hicks": {
+"name": "Elijah Hicks",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"cairo santos": {
+"name": "Cairo Santos",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"ben johnson": {
+"name": "Ben Johnson",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"ryan poles": {
+"name": "Ryan Poles",
+"team": "Chicago Bears",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan love": {
+"name": "Jordan Love",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"tyrod taylor": {
+"name": "Tyrod Taylor",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"josh jacobs": {
+"name": "Josh Jacobs",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"kaleb johnson": {
+"name": "Kaleb Johnson",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"marshawn lloyd": {
+"name": "MarShawn Lloyd",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"chris brooks": {
+"name": "Chris Brooks",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"christian watson": {
+"name": "Christian Watson",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"matthew golden": {
+"name": "Matthew Golden",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"jayden reed": {
+"name": "Jayden Reed",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"savion williams": {
+"name": "Savion Williams",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"bo melton": {
+"name": "Bo Melton",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"tucker kraft": {
+"name": "Tucker Kraft",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"jonnu smith": {
+"name": "Jonnu Smith",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"luke musgrave": {
+"name": "Luke Musgrave",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"elgton jenkins": {
+"name": "Elgton Jenkins",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"aaron banks": {
+"name": "Aaron Banks",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan morgan": {
+"name": "Jordan Morgan",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"sean rhyan": {
+"name": "Sean Rhyan",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"zach tom": {
+"name": "Zach Tom",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"kevin zeitler": {
+"name": "Kevin Zeitler",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"anthony belton": {
+"name": "Anthony Belton",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"micah parsons": {
+"name": "Micah Parsons",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"lukas van ness": {
+"name": "Lukas Van Ness",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"javon hargrave": {
+"name": "Javon Hargrave",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"devonte wyatt": {
+"name": "Devonte Wyatt",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"kenny clark": {
+"name": "Kenny Clark",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"karl brooks": {
+"name": "Karl Brooks",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"barryn sorrell": {
+"name": "Barryn Sorrell",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"edgerrin cooper": {
+"name": "Edgerrin Cooper",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"zaire franklin": {
+"name": "Zaire Franklin",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"isaiah mcduffie": {
+"name": "Isaiah McDuffie",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"ty'ron hopper": {
+"name": "Ty'Ron Hopper",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"xavier mckinney": {
+"name": "Xavier McKinney",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"javon bullard": {
+"name": "Javon Bullard",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"evan williams": {
+"name": "Evan Williams",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"keisean nixon": {
+"name": "Keisean Nixon",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"carrington valentine": {
+"name": "Carrington Valentine",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"benjamin st-juste": {
+"name": "Benjamin St-Juste",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"nate hobbs": {
+"name": "Nate Hobbs",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"matt lafleur": {
+"name": "Matt LaFleur",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"brian gutekunst": {
+"name": "Brian Gutekunst",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"jonathan gannon": {
+"name": "Jonathan Gannon",
+"team": "Green Bay Packers",
+"league": "NFL",
+"src": "kanal"
+},
+"drake maye": {
+"name": "Drake Maye",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"tommy devito": {
+"name": "Tommy DeVito",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"rhamondre stevenson": {
+"name": "Rhamondre Stevenson",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"treveyon henderson": {
+"name": "TreVeyon Henderson",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"corey kiner": {
+"name": "Corey Kiner",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"a.j. brown": {
+"name": "A.J. Brown",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"romeo doubs": {
+"name": "Romeo Doubs",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"demario douglas": {
+"name": "DeMario Douglas",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"kyle williams": {
+"name": "Kyle Williams",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"efton chism iii": {
+"name": "Efton Chism III",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"hunter henry": {
+"name": "Hunter Henry",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"will campbell": {
+"name": "Will Campbell",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"morgan moses": {
+"name": "Morgan Moses",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"alijah vera-tucker": {
+"name": "Alijah Vera-Tucker",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"caleb lomu": {
+"name": "Caleb Lomu",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"jared wilson": {
+"name": "Jared Wilson",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"ben brown": {
+"name": "Ben Brown",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"christian barmore": {
+"name": "Christian Barmore",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"milton williams": {
+"name": "Milton Williams",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"daquan jones": {
+"name": "DaQuan Jones",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"joshua farmer": {
+"name": "Joshua Farmer",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"harold landry iii": {
+"name": "Harold Landry III",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"dre'mont jones": {
+"name": "Dre'Mont Jones",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"robert spillane": {
+"name": "Robert Spillane",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"christian elliss": {
+"name": "Christian Elliss",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"gabe jacas": {
+"name": "Gabe Jacas",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"christian gonzalez": {
+"name": "Christian Gonzalez",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"carlton davis iii": {
+"name": "Carlton Davis III",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"marcus jones": {
+"name": "Marcus Jones",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"kevin byard iii": {
+"name": "Kevin Byard III",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"craig woodson": {
+"name": "Craig Woodson",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylen reed": {
+"name": "Jaylen Reed",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"brenden schooler": {
+"name": "Brenden Schooler",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"andy borregales": {
+"name": "Andy Borregales",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"mike vrabel": {
+"name": "Mike Vrabel",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"josh mcdaniels": {
+"name": "Josh McDaniels",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"eliot wolf": {
+"name": "Eliot Wolf",
+"team": "New England Patriots",
+"league": "NFL",
+"src": "kanal"
+},
+"brock purdy": {
+"name": "Brock Purdy",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"christian mccaffrey": {
+"name": "Christian McCaffrey",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"isaac guerendo": {
+"name": "Isaac Guerendo",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"brandon aiyuk": {
+"name": "Brandon Aiyuk",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"ricky pearsall": {
+"name": "Ricky Pearsall",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"mike evans": {
+"name": "Mike Evans",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"deebo samuel sr.": {
+"name": "Deebo Samuel Sr.",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"demarcus robinson": {
+"name": "Demarcus Robinson",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"christian kirk": {
+"name": "Christian Kirk",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"george kittle": {
+"name": "George Kittle",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"kyle juszczyk": {
+"name": "Kyle Juszczyk",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"trent williams": {
+"name": "Trent Williams",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"jake brendel": {
+"name": "Jake Brendel",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"dominick puni": {
+"name": "Dominick Puni",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"colton mckivitz": {
+"name": "Colton McKivitz",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"connor colby": {
+"name": "Connor Colby",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"nick bosa": {
+"name": "Nick Bosa",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"mykel williams": {
+"name": "Mykel Williams",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"keion white": {
+"name": "Keion White",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"osa odighizuwa": {
+"name": "Osa Odighizuwa",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"alfred collins": {
+"name": "Alfred Collins",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"fred warner": {
+"name": "Fred Warner",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"dre greenlaw": {
+"name": "Dre Greenlaw",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"deommodore lenoir": {
+"name": "Deommodore Lenoir",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"renardo green": {
+"name": "Renardo Green",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"malik mustapha": {
+"name": "Malik Mustapha",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"ji'ayir brown": {
+"name": "Ji'Ayir Brown",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"kyle shanahan": {
+"name": "Kyle Shanahan",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"john lynch": {
+"name": "John Lynch",
+"team": "San Francisco 49ers",
+"league": "NFL",
+"src": "kanal"
+},
+"keelon russell": {
+"name": "Keelon Russell",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"daniel hill": {
+"name": "Daniel Hill",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"trae'shawn brown": {
+"name": "Trae'shawn Brown",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"kevin riley": {
+"name": "Kevin Riley",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"rico scott": {
+"name": "Rico Scott",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"ryan coleman-williams": {
+"name": "Ryan Coleman-Williams",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"lotzeir brooks": {
+"name": "Lotzeir Brooks",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"kaleb edwards": {
+"name": "Kaleb Edwards",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"marshall pritchett": {
+"name": "Marshall Pritchett",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"danny lewis jr.": {
+"name": "Danny Lewis Jr.",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"jackson lloyd": {
+"name": "Jackson Lloyd",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"racin delgatty": {
+"name": "Racin Delgatty",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"michael carroll": {
+"name": "Michael Carroll",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"jayvin james": {
+"name": "Jayvin James",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"mal waldrep jr.": {
+"name": "Mal Waldrep Jr.",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"terrance green": {
+"name": "Terrance Green",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"kedrick bingley-jones": {
+"name": "Kedrick Bingley-Jones",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"devan thompkins": {
+"name": "Devan Thompkins",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"desmond umeozulu": {
+"name": "Desmond Umeozulu",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"yhonzae pierre": {
+"name": "Yhonzae Pierre",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"caleb woodson": {
+"name": "Caleb Woodson",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"luke metz": {
+"name": "Luke Metz",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"zabien brown": {
+"name": "Zabien Brown",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"dijon lee jr.": {
+"name": "Dijon Lee Jr.",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"bray hubbard": {
+"name": "Bray Hubbard",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"keon sabb": {
+"name": "Keon Sabb",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"dre kirkpatrick jr.": {
+"name": "Dre Kirkpatrick Jr.",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"ivan taylor": {
+"name": "Ivan Taylor",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"kalen deboer": {
+"name": "Kalen DeBoer",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"nick saban": {
+"name": "Nick Saban",
+"team": "Alabama Crimson Tide",
+"league": "NCAA",
+"src": "kanal"
+},
+"kyler murray": {
+"name": "Kyler Murray",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"carson wentz": {
+"name": "Carson Wentz",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"max brosmer": {
+"name": "Max Brosmer",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"aaron jones sr.": {
+"name": "Aaron Jones Sr.",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan mason": {
+"name": "Jordan Mason",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"deejay dallas": {
+"name": "DeeJay Dallas",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"justin jefferson": {
+"name": "Justin Jefferson",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan addison": {
+"name": "Jordan Addison",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jauan jennings": {
+"name": "Jauan Jennings",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"tai felton": {
+"name": "Tai Felton",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"t.j. hockenson": {
+"name": "T.J. Hockenson",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"josh oliver": {
+"name": "Josh Oliver",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"christian darrisaw": {
+"name": "Christian Darrisaw",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"brian o'neill": {
+"name": "Brian O'Neill",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"will fries": {
+"name": "Will Fries",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"blake brandel": {
+"name": "Blake Brandel",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"donovan jackson": {
+"name": "Donovan Jackson",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jonathan allen": {
+"name": "Jonathan Allen",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"jalen redmond": {
+"name": "Jalen Redmond",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"levi drake rodriguez": {
+"name": "Levi Drake Rodriguez",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"dallas turner": {
+"name": "Dallas Turner",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"andrew van ginkel": {
+"name": "Andrew Van Ginkel",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jonathan greenard": {
+"name": "Jonathan Greenard",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"kyle van noy": {
+"name": "Kyle Van Noy",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"blake cashman": {
+"name": "Blake Cashman",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"ivan pace jr.": {
+"name": "Ivan Pace Jr.",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"eric wilson": {
+"name": "Eric Wilson",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"byron murphy jr.": {
+"name": "Byron Murphy Jr.",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"isaiah rodgers": {
+"name": "Isaiah Rodgers",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"harrison smith": {
+"name": "Harrison Smith",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"josh metellus": {
+"name": "Josh Metellus",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"theo jackson": {
+"name": "Theo Jackson",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jay ward": {
+"name": "Jay Ward",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"will reichard": {
+"name": "Will Reichard",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"kevin o'connell": {
+"name": "Kevin O'Connell",
+"team": "Minnesota Vikings",
+"league": "NFL",
+"src": "kanal"
+},
+"jayden daniels": {
+"name": "Jayden Daniels",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"marcus mariota": {
+"name": "Marcus Mariota",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"austin ekeler": {
+"name": "Austin Ekeler",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"rachaad white": {
+"name": "Rachaad White",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"jacory croskey-merritt": {
+"name": "Jacory Croskey-Merritt",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"terry mclaurin": {
+"name": "Terry McLaurin",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"stefon diggs": {
+"name": "Stefon Diggs",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"treylon burks": {
+"name": "Treylon Burks",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"luke mccaffrey": {
+"name": "Luke McCaffrey",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"zach ertz": {
+"name": "Zach Ertz",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"chig okonkwo": {
+"name": "Chig Okonkwo",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"ben sinnott": {
+"name": "Ben Sinnott",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"john bates": {
+"name": "John Bates",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"laremy tunsil": {
+"name": "Laremy Tunsil",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"sam cosmi": {
+"name": "Sam Cosmi",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"josh conerly jr.": {
+"name": "Josh Conerly Jr.",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"brandon coleman": {
+"name": "Brandon Coleman",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"nick allegretti": {
+"name": "Nick Allegretti",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"andrew wylie": {
+"name": "Andrew Wylie",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"daron payne": {
+"name": "Daron Payne",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"javon kinlaw": {
+"name": "Javon Kinlaw",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"jer'zhan newton": {
+"name": "Jer'Zhan Newton",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"charles omenihu": {
+"name": "Charles Omenihu",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"deatrich wise jr.": {
+"name": "Deatrich Wise Jr.",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"dorance armstrong": {
+"name": "Dorance Armstrong",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"odafe oweh": {
+"name": "Odafe Oweh",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"frankie luvu": {
+"name": "Frankie Luvu",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"bobby wagner": {
+"name": "Bobby Wagner",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"sonny styles": {
+"name": "Sonny Styles",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"leo chenal": {
+"name": "Leo Chenal",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"mike sainristil": {
+"name": "Mike Sainristil",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"marshon lattimore": {
+"name": "Marshon Lattimore",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"trey amos": {
+"name": "Trey Amos",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"rasul douglas": {
+"name": "Rasul Douglas",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"quan martin": {
+"name": "Quan Martin",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"will harris": {
+"name": "Will Harris",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"percy butler": {
+"name": "Percy Butler",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"dan quinn": {
+"name": "Dan Quinn",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"adam peters": {
+"name": "Adam Peters",
+"team": "Washington Commanders",
+"league": "NFL",
+"src": "kanal"
+},
+"josh allen": {
+"name": "Josh Allen",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"kyle allen": {
+"name": "Kyle Allen",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"james cook iii": {
+"name": "James Cook III",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"ray davis": {
+"name": "Ray Davis",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"ty johnson": {
+"name": "Ty Johnson",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"khalil shakir": {
+"name": "Khalil Shakir",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dj moore": {
+"name": "DJ Moore",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"keon coleman": {
+"name": "Keon Coleman",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"joshua palmer": {
+"name": "Joshua Palmer",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"greg dortch": {
+"name": "Greg Dortch",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dalton kincaid": {
+"name": "Dalton Kincaid",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dawson knox": {
+"name": "Dawson Knox",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"jackson hawes": {
+"name": "Jackson Hawes",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dion dawkins": {
+"name": "Dion Dawkins",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"spencer brown": {
+"name": "Spencer Brown",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"o'cyrus torrence": {
+"name": "O'Cyrus Torrence",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"connor mcgovern": {
+"name": "Connor McGovern",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"lloyd cushenberry": {
+"name": "Lloyd Cushenberry",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"austin corbett": {
+"name": "Austin Corbett",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"ed oliver": {
+"name": "Ed Oliver",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"t.j. sanders": {
+"name": "T.J. Sanders",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dewayne carter": {
+"name": "DeWayne Carter",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"landon jackson": {
+"name": "Landon Jackson",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"greg rousseau": {
+"name": "Greg Rousseau",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"bradley chubb": {
+"name": "Bradley Chubb",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"michael hoecht": {
+"name": "Michael Hoecht",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"mike danna": {
+"name": "Mike Danna",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"terrel bernard": {
+"name": "Terrel Bernard",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dorian williams": {
+"name": "Dorian Williams",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"joe andreessen": {
+"name": "Joe Andreessen",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"christian benford": {
+"name": "Christian Benford",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"maxwell hairston": {
+"name": "Maxwell Hairston",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"dee alford": {
+"name": "Dee Alford",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"c.j. gardner-johnson": {
+"name": "C.J. Gardner-Johnson",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"geno stone": {
+"name": "Geno Stone",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"cole bishop": {
+"name": "Cole Bishop",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"damar hamlin": {
+"name": "Damar Hamlin",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler bass": {
+"name": "Tyler Bass",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"joe brady": {
+"name": "Joe Brady",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"brandon beane": {
+"name": "Brandon Beane",
+"team": "Buffalo Bills",
+"league": "NFL",
+"src": "kanal"
+},
+"aaron rodgers": {
+"name": "Aaron Rodgers",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"mason rudolph": {
+"name": "Mason Rudolph",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"will howard": {
+"name": "Will Howard",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylen warren": {
+"name": "Jaylen Warren",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"rico dowdle": {
+"name": "Rico Dowdle",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"kenneth gainwell": {
+"name": "Kenneth Gainwell",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"dk metcalf": {
+"name": "DK Metcalf",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"michael pittman jr.": {
+"name": "Michael Pittman Jr.",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"roman wilson": {
+"name": "Roman Wilson",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"germie bernard": {
+"name": "Germie Bernard",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"calvin austin iii": {
+"name": "Calvin Austin III",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"pat freiermuth": {
+"name": "Pat Freiermuth",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"darnell washington": {
+"name": "Darnell Washington",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"troy fautanu": {
+"name": "Troy Fautanu",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"broderick jones": {
+"name": "Broderick Jones",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"zach frazier": {
+"name": "Zach Frazier",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"mason mccormick": {
+"name": "Mason McCormick",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"max iheanachor": {
+"name": "Max Iheanachor",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"cameron heyward": {
+"name": "Cameron Heyward",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"keeanu benton": {
+"name": "Keeanu Benton",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"derrick harmon": {
+"name": "Derrick Harmon",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"yahya black": {
+"name": "Yahya Black",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"t.j. watt": {
+"name": "T.J. Watt",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"alex highsmith": {
+"name": "Alex Highsmith",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"nick herbig": {
+"name": "Nick Herbig",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jack sawyer": {
+"name": "Jack Sawyer",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"patrick queen": {
+"name": "Patrick Queen",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"payton wilson": {
+"name": "Payton Wilson",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"cole holcomb": {
+"name": "Cole Holcomb",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen ramsey": {
+"name": "Jalen Ramsey",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"joey porter jr.": {
+"name": "Joey Porter Jr.",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"brandin echols": {
+"name": "Brandin Echols",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jamel dean": {
+"name": "Jamel Dean",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jaquan brisker": {
+"name": "Jaquan Brisker",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"deshon elliott": {
+"name": "DeShon Elliott",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"chris boswell": {
+"name": "Chris Boswell",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"mike mccarthy": {
+"name": "Mike McCarthy",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"omar khan": {
+"name": "Omar Khan",
+"team": "Pittsburgh Steelers",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen hurts": {
+"name": "Jalen Hurts",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"tanner mckee": {
+"name": "Tanner McKee",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"saquon barkley": {
+"name": "Saquon Barkley",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"tank bigsby": {
+"name": "Tank Bigsby",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"will shipley": {
+"name": "Will Shipley",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"devonta smith": {
+"name": "DeVonta Smith",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"marquise brown": {
+"name": "Marquise Brown",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"elijah moore": {
+"name": "Elijah Moore",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"dontayvion wicks": {
+"name": "Dontayvion Wicks",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"britain covey": {
+"name": "Britain Covey",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"dallas goedert": {
+"name": "Dallas Goedert",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"johnny mundt": {
+"name": "Johnny Mundt",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan mailata": {
+"name": "Jordan Mailata",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"lane johnson": {
+"name": "Lane Johnson",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler steen": {
+"name": "Tyler Steen",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"landon dickerson": {
+"name": "Landon Dickerson",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen carter": {
+"name": "Jalen Carter",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan davis": {
+"name": "Jordan Davis",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"moro ojomo": {
+"name": "Moro Ojomo",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"ty robinson": {
+"name": "Ty Robinson",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"nolan smith jr.": {
+"name": "Nolan Smith Jr.",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jalyx hunt": {
+"name": "Jalyx Hunt",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"azeez ojulari": {
+"name": "Azeez Ojulari",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"zack baun": {
+"name": "Zack Baun",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jihaad campbell": {
+"name": "Jihaad Campbell",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jeremiah trotter jr.": {
+"name": "Jeremiah Trotter Jr.",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"quinyon mitchell": {
+"name": "Quinyon Mitchell",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"cooper dejean": {
+"name": "Cooper DeJean",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"kelee ringo": {
+"name": "Kelee Ringo",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"riq woolen": {
+"name": "Riq Woolen",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"andrew mukuba": {
+"name": "Andrew Mukuba",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"jake elliott": {
+"name": "Jake Elliott",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"nick sirianni": {
+"name": "Nick Sirianni",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"howie roseman": {
+"name": "Howie Roseman",
+"team": "Philadelphia Eagles",
+"league": "NFL",
+"src": "kanal"
+},
+"kirk cousins": {
+"name": "Kirk Cousins",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"ashton jeanty": {
+"name": "Ashton Jeanty",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"brock bowers": {
+"name": "Brock Bowers",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"tre tucker": {
+"name": "Tre Tucker",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen nailor": {
+"name": "Jalen Nailor",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"jack bech": {
+"name": "Jack Bech",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"michael mayer": {
+"name": "Michael Mayer",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"kolton miller": {
+"name": "Kolton Miller",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler linderbaum": {
+"name": "Tyler Linderbaum",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"jackson powers-johnson": {
+"name": "Jackson Powers-Johnson",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"spencer burford": {
+"name": "Spencer Burford",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"dj glaze": {
+"name": "DJ Glaze",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"maxx crosby": {
+"name": "Maxx Crosby",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"kwity paye": {
+"name": "Kwity Paye",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"tonka hemingway": {
+"name": "Tonka Hemingway",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"adam butler": {
+"name": "Adam Butler",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"nakobe dean": {
+"name": "Nakobe Dean",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"devin white": {
+"name": "Devin White",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"eric stokes": {
+"name": "Eric Stokes",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"darien porter": {
+"name": "Darien Porter",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"jeremy chinn": {
+"name": "Jeremy Chinn",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"isaiah pola-mao": {
+"name": "Isaiah Pola-Mao",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"klint kubiak": {
+"name": "Klint Kubiak",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"andrew janocko": {
+"name": "Andrew Janocko",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"rob leonard": {
+"name": "Rob Leonard",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"john spytek": {
+"name": "John Spytek",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"tom brady": {
+"name": "Tom Brady",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"mark davis": {
+"name": "Mark Davis",
+"team": "Las Vegas Raiders",
+"league": "NFL",
+"src": "kanal"
+},
+"matthew stafford": {
+"name": "Matthew Stafford",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"kyren williams": {
+"name": "Kyren Williams",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"blake corum": {
+"name": "Blake Corum",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"puka nacua": {
+"name": "Puka Nacua",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"davante adams": {
+"name": "Davante Adams",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan whittington": {
+"name": "Jordan Whittington",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"tutu atwell": {
+"name": "Tutu Atwell",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"colby parkinson": {
+"name": "Colby Parkinson",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler higbee": {
+"name": "Tyler Higbee",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"terrance ferguson": {
+"name": "Terrance Ferguson",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"alaric jackson": {
+"name": "Alaric Jackson",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"steve avila": {
+"name": "Steve Avila",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"coleman shelton": {
+"name": "Coleman Shelton",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"kevin dotson": {
+"name": "Kevin Dotson",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"warren mcclendon jr.": {
+"name": "Warren McClendon Jr.",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"beaux limmer": {
+"name": "Beaux Limmer",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"aaron donald": {
+"name": "Aaron Donald",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"myles garrett": {
+"name": "Myles Garrett",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"braden fiske": {
+"name": "Braden Fiske",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"kobie turner": {
+"name": "Kobie Turner",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"poona ford": {
+"name": "Poona Ford",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"byron young": {
+"name": "Byron Young",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"josaiah stewart": {
+"name": "Josaiah Stewart",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"nate landman": {
+"name": "Nate Landman",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"omar speights": {
+"name": "Omar Speights",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"trent mcduffie": {
+"name": "Trent McDuffie",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"emmanuel forbes": {
+"name": "Emmanuel Forbes",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylen watson": {
+"name": "Jaylen Watson",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"kam curl": {
+"name": "Kam Curl",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"kamren kinchens": {
+"name": "Kamren Kinchens",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"quentin lake": {
+"name": "Quentin Lake",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"sean mcvay": {
+"name": "Sean McVay",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"les snead": {
+"name": "Les Snead",
+"team": "Los Angeles Rams",
+"league": "NFL",
+"src": "kanal"
+},
+"dak prescott": {
+"name": "Dak Prescott",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"javonte williams": {
+"name": "Javonte Williams",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"ceedee lamb": {
+"name": "CeeDee Lamb",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"george pickens": {
+"name": "George Pickens",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"ryan flournoy": {
+"name": "Ryan Flournoy",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"jake ferguson": {
+"name": "Jake Ferguson",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler smith": {
+"name": "Tyler Smith",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler guyton": {
+"name": "Tyler Guyton",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"cooper beebe": {
+"name": "Cooper Beebe",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler booker": {
+"name": "Tyler Booker",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"terence steele": {
+"name": "Terence Steele",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"quinnen williams": {
+"name": "Quinnen Williams",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"rashan gary": {
+"name": "Rashan Gary",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"donovan ezeiruaku": {
+"name": "Donovan Ezeiruaku",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"otito ogbonnia": {
+"name": "Otito Ogbonnia",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"demarvion overshown": {
+"name": "DeMarvion Overshown",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"dee winters": {
+"name": "Dee Winters",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"daron bland": {
+"name": "DaRon Bland",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"trevon diggs": {
+"name": "Trevon Diggs",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"cobie durant": {
+"name": "Cobie Durant",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"malik hooker": {
+"name": "Malik Hooker",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen thompson": {
+"name": "Jalen Thompson",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"brian schottenheimer": {
+"name": "Brian Schottenheimer",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"klayton adams": {
+"name": "Klayton Adams",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"christian parker": {
+"name": "Christian Parker",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"jerry jones": {
+"name": "Jerry Jones",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"stephen jones": {
+"name": "Stephen Jones",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"will grier": {
+"name": "Will Grier",
+"team": "Dallas Cowboys",
+"league": "NFL",
+"src": "kanal"
+},
+"jaxson dart": {
+"name": "Jaxson Dart",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"cam skattebo": {
+"name": "Cam Skattebo",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"malik nabers": {
+"name": "Malik Nabers",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"darnell mooney": {
+"name": "Darnell Mooney",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"malachi fields": {
+"name": "Malachi Fields",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"isaiah likely": {
+"name": "Isaiah Likely",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"patrick ricard": {
+"name": "Patrick Ricard",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"andrew thomas": {
+"name": "Andrew Thomas",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"jon runyan jr.": {
+"name": "Jon Runyan Jr.",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"john michael schmitz jr.": {
+"name": "John Michael Schmitz Jr.",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"francis mauigoa": {
+"name": "Francis Mauigoa",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"jermaine eluemunor": {
+"name": "Jermaine Eluemunor",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"brian burns": {
+"name": "Brian Burns",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"abdul carter": {
+"name": "Abdul Carter",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"dj reader": {
+"name": "DJ Reader",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"shelby harris": {
+"name": "Shelby Harris",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"chauncey golston": {
+"name": "Chauncey Golston",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"arvell reese": {
+"name": "Arvell Reese",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"deonte banks": {
+"name": "Deonte Banks",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"greg newsome ii": {
+"name": "Greg Newsome II",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"dru phillips": {
+"name": "Dru Phillips",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler nubin": {
+"name": "Tyler Nubin",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"jevon holland": {
+"name": "Jevon Holland",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"dominic zvada": {
+"name": "Dominic Zvada",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan stout": {
+"name": "Jordan Stout",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"john harbaugh": {
+"name": "John Harbaugh",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"joe schoen": {
+"name": "Joe Schoen",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"john mara": {
+"name": "John Mara",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"eli manning": {
+"name": "Eli Manning",
+"team": "New York Giants",
+"league": "NFL",
+"src": "kanal"
+},
+"shedeur sanders": {
+"name": "Shedeur Sanders",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"deshaun watson": {
+"name": "Deshaun Watson",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"dillon gabriel": {
+"name": "Dillon Gabriel",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"quinshon judkins": {
+"name": "Quinshon Judkins",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"jerome ford": {
+"name": "Jerome Ford",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"jerry jeudy": {
+"name": "Jerry Jeudy",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"cedric tillman": {
+"name": "Cedric Tillman",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"kc concepcion": {
+"name": "KC Concepcion",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"denzel boston": {
+"name": "Denzel Boston",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"harold fannin jr.": {
+"name": "Harold Fannin Jr.",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"tytus howard": {
+"name": "Tytus Howard",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"zion johnson": {
+"name": "Zion Johnson",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"teven jenkins": {
+"name": "Teven Jenkins",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"spencer fano": {
+"name": "Spencer Fano",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"dawand jones": {
+"name": "Dawand Jones",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"jared verse": {
+"name": "Jared Verse",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"mason graham": {
+"name": "Mason Graham",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"mike hall jr.": {
+"name": "Mike Hall Jr.",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"denzel ward": {
+"name": "Denzel Ward",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"martin emerson": {
+"name": "Martin Emerson",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"grant delpit": {
+"name": "Grant Delpit",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"emmanuel mcneil-warren": {
+"name": "Emmanuel McNeil-Warren",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"carson schwesinger": {
+"name": "Carson Schwesinger",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"todd monken": {
+"name": "Todd Monken",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"andrew berry": {
+"name": "Andrew Berry",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"jimmy haslam": {
+"name": "Jimmy Haslam",
+"team": "Cleveland Browns",
+"league": "NFL",
+"src": "kanal"
+},
+"sam darnold": {
+"name": "Sam Darnold",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"zach charbonnet": {
+"name": "Zach Charbonnet",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"kenneth walker iii": {
+"name": "Kenneth Walker III",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"jaxon smith-njigba": {
+"name": "Jaxon Smith-Njigba",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"cooper kupp": {
+"name": "Cooper Kupp",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"rashid shaheed": {
+"name": "Rashid Shaheed",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"aj barner": {
+"name": "AJ Barner",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"charles cross": {
+"name": "Charles Cross",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"grey zabel": {
+"name": "Grey Zabel",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"jalen sundell": {
+"name": "Jalen Sundell",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"anthony bradford": {
+"name": "Anthony Bradford",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"abraham lucas": {
+"name": "Abraham Lucas",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"leonard williams": {
+"name": "Leonard Williams",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"byron murphy ii": {
+"name": "Byron Murphy II",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"jarran reed": {
+"name": "Jarran Reed",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"demarcus lawrence": {
+"name": "DeMarcus Lawrence",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"uchenna nwosu": {
+"name": "Uchenna Nwosu",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"ernest jones iv": {
+"name": "Ernest Jones IV",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"drake thomas": {
+"name": "Drake Thomas",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"boye mafe": {
+"name": "Boye Mafe",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"devon witherspoon": {
+"name": "Devon Witherspoon",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"josh jobe": {
+"name": "Josh Jobe",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"julian love": {
+"name": "Julian Love",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"ty okada": {
+"name": "Ty Okada",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"mike macdonald": {
+"name": "Mike Macdonald",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"john schneider": {
+"name": "John Schneider",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"jody allen": {
+"name": "Jody Allen",
+"team": "Seattle Seahawks",
+"league": "NFL",
+"src": "kanal"
+},
+"patrick mahomes": {
+"name": "Patrick Mahomes",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"kenneth walker": {
+"name": "Kenneth Walker",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"isiah pacheco": {
+"name": "Isiah Pacheco",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"travis kelce": {
+"name": "Travis Kelce",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"rashee rice": {
+"name": "Rashee Rice",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"xavier worthy": {
+"name": "Xavier Worthy",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"tyquan thornton": {
+"name": "Tyquan Thornton",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"hollywood brown": {
+"name": "Hollywood Brown",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"noah gray": {
+"name": "Noah Gray",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"creed humphrey": {
+"name": "Creed Humphrey",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"trey smith": {
+"name": "Trey Smith",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"josh simmons": {
+"name": "Josh Simmons",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylon moore": {
+"name": "Jaylon Moore",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"kingsley suamataia": {
+"name": "Kingsley Suamataia",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"chris jones": {
+"name": "Chris Jones",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"george karlaftis": {
+"name": "George Karlaftis",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"ashton gillotte": {
+"name": "Ashton Gillotte",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"khyiris tonga": {
+"name": "Khyiris Tonga",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"nick bolton": {
+"name": "Nick Bolton",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"drue tranquill": {
+"name": "Drue Tranquill",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"nohl williams": {
+"name": "Nohl Williams",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"mansoor delane": {
+"name": "Mansoor Delane",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"bryan cook": {
+"name": "Bryan Cook",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal",
+"alts": [
+{
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+}
+]
+},
+"chamarri conner": {
+"name": "Chamarri Conner",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"alohi gilman": {
+"name": "Alohi Gilman",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"andy reid": {
+"name": "Andy Reid",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"brett veach": {
+"name": "Brett Veach",
+"team": "Kansas City Chiefs",
+"league": "NFL",
+"src": "kanal"
+},
+"bo nix": {
+"name": "Bo Nix",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jarrett stidham": {
+"name": "Jarrett Stidham",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"sam ehlinger": {
+"name": "Sam Ehlinger",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"j.k. dobbins": {
+"name": "J.K. Dobbins",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jonah coleman": {
+"name": "Jonah Coleman",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"cody schrader": {
+"name": "Cody Schrader",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"courtland sutton": {
+"name": "Courtland Sutton",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jaylen waddle": {
+"name": "Jaylen Waddle",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"marvin mims jr.": {
+"name": "Marvin Mims Jr.",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"troy franklin": {
+"name": "Troy Franklin",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"pat bryant": {
+"name": "Pat Bryant",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"evan engram": {
+"name": "Evan Engram",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"adam trautman": {
+"name": "Adam Trautman",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"nate adkins": {
+"name": "Nate Adkins",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"garett bolles": {
+"name": "Garett Bolles",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"mike mcglinchey": {
+"name": "Mike McGlinchey",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"quinn meinerz": {
+"name": "Quinn Meinerz",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"ben powers": {
+"name": "Ben Powers",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"luke wattenberg": {
+"name": "Luke Wattenberg",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"zach allen": {
+"name": "Zach Allen",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"d.j. jones": {
+"name": "D.J. Jones",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"malcolm roach": {
+"name": "Malcolm Roach",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"sai'vion jones": {
+"name": "Sai'vion Jones",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"nik bonitto": {
+"name": "Nik Bonitto",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jonathon cooper": {
+"name": "Jonathon Cooper",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"dondrea tillman": {
+"name": "Dondrea Tillman",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"que robinson": {
+"name": "Que Robinson",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"alex singleton": {
+"name": "Alex Singleton",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"justin strnad": {
+"name": "Justin Strnad",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"karene reid": {
+"name": "Karene Reid",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"pat surtain ii": {
+"name": "Pat Surtain II",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"riley moss": {
+"name": "Riley Moss",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jahdae barron": {
+"name": "Jahdae Barron",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"ja'quan mcmillian": {
+"name": "Ja'Quan McMillian",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"kris abrams-draine": {
+"name": "Kris Abrams-Draine",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"talanoa hufanga": {
+"name": "Talanoa Hufanga",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"brandon jones": {
+"name": "Brandon Jones",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"wil lutz": {
+"name": "Wil Lutz",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"sean payton": {
+"name": "Sean Payton",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"george paton": {
+"name": "George Paton",
+"team": "Denver Broncos",
+"league": "NFL",
+"src": "kanal"
+},
+"jared goff": {
+"name": "Jared Goff",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"jahmyr gibbs": {
+"name": "Jahmyr Gibbs",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"amon-ra st. brown": {
+"name": "Amon-Ra St. Brown",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"jameson williams": {
+"name": "Jameson Williams",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"isaac teslaa": {
+"name": "Isaac TeSlaa",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"sam laporta": {
+"name": "Sam LaPorta",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"penei sewell": {
+"name": "Penei Sewell",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"christian mahogany": {
+"name": "Christian Mahogany",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"tate ratledge": {
+"name": "Tate Ratledge",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"cade mays": {
+"name": "Cade Mays",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"aidan hutchinson": {
+"name": "Aidan Hutchinson",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"alim mcneill": {
+"name": "Alim McNeill",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"tyleik williams": {
+"name": "Tyleik Williams",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"tyler lacy": {
+"name": "Tyler Lacy",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"jack campbell": {
+"name": "Jack Campbell",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"derrick barnes": {
+"name": "Derrick Barnes",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"brian branch": {
+"name": "Brian Branch",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"kerby joseph": {
+"name": "Kerby Joseph",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"terrion arnold": {
+"name": "Terrion Arnold",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"d.j. reed": {
+"name": "D.J. Reed",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"rock ya-sin": {
+"name": "Rock Ya-Sin",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"jake bates": {
+"name": "Jake Bates",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"jack fox": {
+"name": "Jack Fox",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"dan campbell": {
+"name": "Dan Campbell",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"brad holmes": {
+"name": "Brad Holmes",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"sheila ford hamp": {
+"name": "Sheila Ford Hamp",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"barry sanders": {
+"name": "Barry Sanders",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"calvin johnson": {
+"name": "Calvin Johnson",
+"team": "Detroit Lions",
+"league": "NFL",
+"src": "kanal"
+},
+"joe burrow": {
+"name": "Joe Burrow",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"chase brown": {
+"name": "Chase Brown",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"ja'marr chase": {
+"name": "Ja'Marr Chase",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"tee higgins": {
+"name": "Tee Higgins",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"andrei iosivas": {
+"name": "Andrei Iosivas",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"drew sample": {
+"name": "Drew Sample",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"mike gesicki": {
+"name": "Mike Gesicki",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"orlando brown jr.": {
+"name": "Orlando Brown Jr.",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"ted karras": {
+"name": "Ted Karras",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"dylan fairchild": {
+"name": "Dylan Fairchild",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"amarius mims": {
+"name": "Amarius Mims",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"dalton risner": {
+"name": "Dalton Risner",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"myles murphy": {
+"name": "Myles Murphy",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"dexter lawrence ii": {
+"name": "Dexter Lawrence II",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"demetrius knight jr.": {
+"name": "Demetrius Knight Jr.",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"barrett carter": {
+"name": "Barrett Carter",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"logan wilson": {
+"name": "Logan Wilson",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"dax hill": {
+"name": "Dax Hill",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"dj turner ii": {
+"name": "DJ Turner II",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"jordan battle": {
+"name": "Jordan Battle",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"evan mcpherson": {
+"name": "Evan McPherson",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"zac taylor": {
+"name": "Zac Taylor",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"duke tobin": {
+"name": "Duke Tobin",
+"team": "Cincinnati Bengals",
+"league": "NFL",
+"src": "kanal"
+},
+"luka doncic": {
+"name": "Luka Doncic",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"austin reaves": {
+"name": "Austin Reaves",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"quentin grimes": {
+"name": "Quentin Grimes",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"walker kessler": {
+"name": "Walker Kessler",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"sandro mamukelashvili": {
+"name": "Sandro Mamukelashvili",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"collin sexton": {
+"name": "Collin Sexton",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"jake laravia": {
+"name": "Jake LaRavia",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"jarred vanderbilt": {
+"name": "Jarred Vanderbilt",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"jaden hardy": {
+"name": "Jaden Hardy",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"dalton knecht": {
+"name": "Dalton Knecht",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"bronny james": {
+"name": "Bronny James",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"adou thiero": {
+"name": "Adou Thiero",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"cameron carr": {
+"name": "Cameron Carr",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"rui hachimura": {
+"name": "Rui Hachimura",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"gabe vincent": {
+"name": "Gabe Vincent",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"maxi kleber": {
+"name": "Maxi Kleber",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"marcus smart": {
+"name": "Marcus Smart",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"deandre ayton": {
+"name": "Deandre Ayton",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"lebron james": {
+"name": "LeBron James",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"anthony davis": {
+"name": "Anthony Davis",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"j.j. redick": {
+"name": "J.J. Redick",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"rob pelinka": {
+"name": "Rob Pelinka",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"jeanie buss": {
+"name": "Jeanie Buss",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"magic johnson": {
+"name": "Magic Johnson",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"kobe bryant": {
+"name": "Kobe Bryant",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"shaquille o'neal": {
+"name": "Shaquille O'Neal",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"jerry west": {
+"name": "Jerry West",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"kareem abdul-jabbar": {
+"name": "Kareem Abdul-Jabbar",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"phil jackson": {
+"name": "Phil Jackson",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+},
+"pat riley": {
+"name": "Pat Riley",
+"team": "Los Angeles Lakers",
+"league": "NBA",
+"src": "kanal"
+}
+}
+}

@@ -21,6 +21,20 @@ API = "https://commons.wikimedia.org/w/api.php"
 UA = {"User-Agent": "knicks-auto-daily/1.0 (github actions; contact: repo owner)"}
 MIN_TIERS = [(1800, 1100), (1400, 900), (1000, 650)]   # relax until something fits
 
+# Bu surum Knicks'e gomuluydu: takim/spor/lig sabitleri yoktu, ama
+# dogrulama ve oyuncu veritabani bunlari kullaniyor. channel.json'da varsa
+# oradan, yoksa kanalin kendi degerleriyle.
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import channel as _CH
+    SPORT = _CH.get("sport", "basketball")
+    VENUE = _CH.get("venue", "Madison Square Garden")
+    TEAM = _CH.get("team", "New York Knicks")
+    LEAGUE = _CH.get("league", "NBA")
+except Exception:
+    SPORT, VENUE = "basketball", "Madison Square Garden"
+    TEAM, LEAGUE = "New York Knicks", "NBA"
+
 NAMES = ["Jalen Brunson", "Karl-Anthony Towns", "OG Anunoby", "Mikal Bridges",
          "Josh Hart", "Miles McBride", "Mitchell Robinson", "Landry Shamet",
          "Tyler Kolek", "Pacome Dadiet", "Guerschon Yabusele", "Jordan Clarkson",
@@ -53,13 +67,99 @@ def face_score(path):
     except Exception:
         return 0.0
 
+# --------------------------------------------------- dogrulama
+# Arama "Jalen Brown" yazinca ayni adli bir muzisyeni de dondurebiliyor.
+# Yanlis yuz, hic yuz olmamasindan daha kotu — o yuzden her aday iki
+# testten geciyor: dosya adi kisinin SOYADINI icerecek, ve dosya adi ya
+# da kategorilerinden biri ligi/sporu dogrulayacak.
+SPORT_WORDS = {
+    "football": ("american football", "football", "nfl", "quarterback",
+                 "ncaa", "college football", "gridiron", "touchdown"),
+    "basketball": ("basketball", "nba", "ncaa", "wnba", "euroleague"),
+    "weather": ("weather", "storm", "hurricane", "radar", "noaa"),
+}
+# Ayni ada sahip baska alanlardan gelen dosyalar
+WRONG_FIELD = (
+    "musician", "singer", "rapper", "band", "album", "actor", "actress",
+    "film", "politician", "senator", "congress", "cricket", "rugby",
+    "wrestler", "boxer", "cyclist", "chess", "painter", "author",
+    "bishop", "church", "locomotive", "aircraft", "ship", "butterfly",
+    "species", "moth", "plant", "station", "bridge", "street", "hotel",
+)
+
+def _sport_tokens():
+    base = SPORT_WORDS.get(str(SPORT).lower(), ())
+    extra = tuple(w for w in str(TEAM).lower().split() if len(w) > 3)
+    lg = str(globals().get("LEAGUE", "")).lower()
+    return tuple(t for t in (base + extra + ((lg,) if lg else ())) if t)
+
+# --------------------------------------------------- oyuncu veritabani
+# Metinde gecen her buyuk harfli isim bir oyuncu degil, ve "Josh Allen"
+# diye arayinca Commons'ta ayni adli baska insanlar da cikiyor. players.json
+# 1.400'den fazla guncel oyuncuyu takimiyla birlikte tutuyor; isim oradaysa
+# aramaya takim adini da koyuyoruz ve dosyayi oyuncunun tam adiyla
+# kaydediyoruz — faces.py editte senkronu bu ada gore buluyor.
+try:
+    import faces as _F
+except Exception:
+    _F = None
+
+
+def player_of(name):
+    if _F is None:
+        return None
+    try:
+        return _F.player_info(name, prefer_team=TEAM)
+    except Exception:
+        try:
+            return _F.player_info(name)
+        except Exception:
+            return None
+
+
+def team_tokens(p):
+    if not p:
+        return ()
+    t = [w for w in str(p.get("team", "")).lower().split() if len(w) > 3]
+    lg = str(p.get("league", "")).lower()
+    return tuple(t + ([lg] if lg else []))
+
+
+def query_for(term):
+    """(arama cumlesi, oyuncu kaydi) — bilinen oyuncu ise takimiyla sor."""
+    p = player_of(term)
+    if p and p.get("team"):
+        return f"{p['name']} {p['team']}", p
+    if p:
+        return f"{p['name']} {p.get('league','')} {SPORT}".strip(), p
+    return term + " " + SPORT, None
+
+
+def verify(title, cats, person, extra=()):
+    """Bu dosya gercekten bu sporcunun mu?"""
+    hay = (title + " " + " ".join(cats)).lower()
+    words = [w for w in re.split(r"[^a-z']+", str(person).lower()) if w]
+    surname = words[-1] if words else ""
+    if len(surname) < 4 and len(words) > 1:
+        surname = words[-2]
+    if surname and surname not in hay:
+        return False, "soyadi dosyada yok"
+    for bad in WRONG_FIELD:
+        if bad in hay:
+            return False, f"baska alan: {bad}"
+    toks = _sport_tokens() + tuple(extra or ())
+    if toks and not any(t in hay for t in toks):
+        return False, "lig/spor dogrulanamadi"
+    return True, ""
+
 def candidates(term):
     """[(area, url, artist, licence, title)] — best resolution first."""
     try:
         d = fetch_json({
             "action": "query", "format": "json", "generator": "search",
             "gsrsearch": f'filetype:bitmap "{term}"', "gsrnamespace": "6",
-            "gsrlimit": "14", "prop": "imageinfo",
+            "gsrlimit": "14", "prop": "imageinfo|categories",
+            "cllimit": "max",
             "iiprop": "url|size|extmetadata", "iiurlwidth": "4000"})
     except Exception as e:
         print(f"[photos] search failed for {term}: {e}")
@@ -75,14 +175,17 @@ def candidates(term):
         artist = re.sub(r"<[^>]+>", "",
                         (meta.get("Artist") or {}).get("value", "")).strip()
         lic = (meta.get("LicenseShortName") or {}).get("value", "")
-        rows.append((w, h, w * h, ii["thumburl"], artist, lic, p.get("title", "")))
+        cats = [c.get("title", "").replace("Category:", "")
+                for c in (p.get("categories") or [])]
+        rows.append((w, h, w * h, ii["thumburl"], artist, lic,
+                     p.get("title", ""), cats))
     for min_w, min_h in MIN_TIERS:
         ok = [r for r in rows if r[0] >= min_w and r[1] >= min_h]
         if ok:
             ok.sort(key=lambda r: -r[2])
-            return [(r[2], r[3], r[4], r[5], r[6]) for r in ok]
+            return [(r[2], r[3], r[4], r[5], r[6], r[7]) for r in ok]
     rows.sort(key=lambda r: -r[2])
-    return [(r[2], r[3], r[4], r[5], r[6]) for r in rows]
+    return [(r[2], r[3], r[4], r[5], r[6], r[7]) for r in rows]
 
 def download(url, path):
     req = urllib.request.Request(url, headers=UA)
@@ -111,16 +214,29 @@ def main():
 
     credits, n_ok = [], 0
     for term in wanted:
-        query = term if "Garden" in term else term + " basketball"
+        if term in (TEAM, VENUE):
+            query, pinfo = term, None
+        else:
+            query, pinfo = query_for(term)
+            if pinfo:
+                print(f"[photos] {term} -> {pinfo['name']} "
+                      f"({pinfo.get('team') or '?'})")
         cands = candidates(query)
         if not cands:
             print(f"[photos] no candidate for {term}")
             continue
-        is_person = term not in ("New York Knicks", "Madison Square Garden")
-        dest = os.path.join(OUT, re.sub(r"[^a-z0-9]+", "_", term.lower()) + ".jpg")
+        is_person = term not in (TEAM, VENUE)
+        label = pinfo["name"] if pinfo else term
+        dest = os.path.join(OUT, re.sub(r"[^a-z0-9]+", "_", label.lower()) + ".jpg")
         best = None                       # (score, tmp, artist, lic, title)
-        for k, (_, url, artist, lic, title) in enumerate(
-                cands[:4] if is_person else cands[:1]):
+        for k, (_, url, artist, lic, title, cats) in enumerate(
+                cands[:6] if is_person else cands[:2]):
+            if is_person:
+                ok, why = verify(title, cats, label, team_tokens(pinfo))
+                if not ok:
+                    print(f"[photos] {term}: atlandi ({why}) "
+                          f"{title.replace(chr(34), chr(39))[:60]}")
+                    continue
             tmp = f"{dest}.c{k}"
             try:
                 download(url, tmp)

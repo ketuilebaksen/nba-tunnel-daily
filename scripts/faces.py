@@ -52,6 +52,10 @@ def name_from_filename(path):
         if not w or w.isdigit() or w in _JUNK:
             continue
         out.append(w)
+    # "James_Cook_III.jpg" ile "James_Cook.jpg" ayni insan: sonek kalkmazsa
+    # "cook" iki ayri kisiye isaret ediyor sanilip belirsiz diye atiliyordu.
+    while len(out) > 2 and out[-1] in ("jr", "sr", "ii", "iii", "iv", "v"):
+        out.pop()
     return out
 
 
@@ -98,13 +102,21 @@ def find(index, words):
     """
     if not words:
         return None
-    toks = [(t, _clean(w)) for t, w in words]
-    toks = [(t, w) for t, w in toks if w]
+    # Buyuk harf bilgisi tutuluyor: "Bridges" oyuncu, "bridges" koprudur.
+    # Gercek bir metinde tam olarak bu oldu — 38. saniyede "bridges" kelimesi
+    # gecti ve Mikal Bridges'in fotografi geldi. Whisper ozel isimleri buyuk
+    # harfle yaziyor, o yuzden sadece soyadiyla eslesen bir aday icin kelimenin
+    # buyuk harfle baslamasi sart.
+    toks = []
+    for t, w in words:
+        c = _clean(w)
+        if c:
+            toks.append((t, c, str(w)[:1].isupper()))
     if not toks:
         return None
 
     best = None                                   # (position, paths, name, t)
-    for i, (t, w) in enumerate(toks):
+    for i, (t, w, _cap) in enumerate(toks):
         for span in (3, 2):                       # "karl anthony towns" first
             if i + span > len(toks):
                 continue
@@ -117,7 +129,93 @@ def find(index, words):
     if best:
         return best[1], best[2], best[3]
 
-    for i, (t, w) in enumerate(toks):
-        if w in index["surname"]:
+    for i, (t, w, cap) in enumerate(toks):
+        if w in index["surname"] and (cap or i == 0):
             return index["surname"][w], w, t
     return None
+
+
+# ------------------------------------------------- oyuncu veritabani
+# scripts/players.json: resmi takim kadro sayfalarindan derlenmis
+# isim -> takim/lig eslemesi. Iki ise yariyor:
+#   1. Metinden cikan bir ismin gercekten oyuncu olup olmadigini soyluyor
+#      (muhabirler, sunucular, rastgele buyuk harfli ikililer elenir).
+#   2. Fotograf ararken takim adini sorguya katiyor — "Jalen Brunson
+#      New York Knicks basketball" aramasi "Jalen Brunson basketball"
+#      aramasindan cok daha isabetli.
+_PLAYERS = None
+_PSUR = None
+_SUFFIX = ("jr", "sr", "ii", "iii", "iv", "v")
+
+
+def _pkey(name):
+    return " ".join(w for w in re.split(r"[^A-Za-z']+", _ascii(str(name)).lower()) if w)
+
+
+def load_players(script_dir=None):
+    """scripts/players.json -> {isim: {name, team, league, src, alts}}"""
+    global _PLAYERS, _PSUR
+    if _PLAYERS is not None:
+        return _PLAYERS
+    raw = {}
+    d = script_dir or os.path.dirname(os.path.abspath(__file__))
+    try:
+        import json
+        with open(os.path.join(d, "players.json"), encoding="utf-8") as f:
+            raw = (json.load(f) or {}).get("players") or {}
+    except Exception:
+        raw = {}
+    _PLAYERS = {}
+    _PSUR = {}
+    for k, v in raw.items():
+        key = _pkey(v.get("name") or k)
+        if not key:
+            continue
+        w = key.split()
+        keys = [key]
+        # "James Cook III" metinde "James Cook" diye geciyor
+        while len(w) > 2 and w[-1] in _SUFFIX:
+            w = w[:-1]
+            keys.append(" ".join(w))
+        for kk in keys:
+            _PLAYERS.setdefault(kk, v)
+        sur = w[-1]
+        if len(sur) >= 4:
+            _PSUR.setdefault(sur, []).append(v)
+    return _PLAYERS
+
+
+def player_info(name, script_dir=None, prefer_team=""):
+    """Bu isim bilinen bir oyuncu mu? Oyleyse takimi ve ligi.
+
+    prefer_team: ayni ad birden fazla takimda geciyorsa (NFL'de iki Josh
+    Allen var) kanalin kendi takimi tercih edilir.
+    """
+    db = load_players(script_dir)
+    if not db:
+        return None
+    key = _pkey(name)
+    if not key:
+        return None
+    hit = db.get(key)
+    words = key.split()
+    if hit is None and len(words) > 2:
+        for i in range(len(words) - 1):
+            hit = db.get(words[i] + " " + words[-1])
+            if hit:
+                break
+    if hit is None and len(words) == 1:
+        m = _PSUR.get(words[0]) or []
+        if len({v["name"] for v in m}) == 1:
+            hit = m[0]
+    if hit is None:
+        return None
+    pt = _pkey(prefer_team)
+    if pt and _pkey(hit.get("team")) != pt:
+        for a in (hit.get("alts") or []):
+            if _pkey(a.get("team")) == pt:
+                out = dict(hit)
+                out.update({"team": a.get("team"), "league": a.get("league"),
+                            "src": a.get("src")})
+                return out
+    return hit

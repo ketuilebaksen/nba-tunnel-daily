@@ -910,7 +910,6 @@ def main():
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
          "-movflags", "+faststart", "-shortest", final])
-    FACES.report()
     print(f"[assemble] DONE -> work/final.mp4 ({ffdur(final)/60:.1f} min)")
 
 if __name__ == "__main__":
