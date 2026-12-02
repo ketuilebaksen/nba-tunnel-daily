@@ -466,6 +466,147 @@ def build_opener(out, dur, photos, broll, script, seg_dir):
     return out
 
 
+# ------------------------------------------------------------------ yuz kesimi
+# "Brunson" denirken ekranda Brunson olsun. Fotograflar oyuncunun adiyla
+# kayitli oldugu icin isimle dosya adi eslestiriliyor; hangi release'den
+# geldigi onemli degil, is akisi hepsini work/photos altina indiriyor.
+
+def _face_cfg(key, default):
+    """channel.json degeri, depo degiskeniyle ezilebilir."""
+    env = os.environ.get(key.upper())
+    if env not in (None, ""):
+        return env
+    try:
+        import channel as _CH
+        return _CH.get(key, default)
+    except Exception:
+        return default
+
+FACE_SYNC = str(_face_cfg("face_sync", 1)).lower() not in ("0", "false", "no", "off")
+FACE_SHARE = float(_face_cfg("face_share", 0.55))     # kesimlerin en fazla %40'i
+FACE_GAP = float(_face_cfg("face_gap_sec", 5.0))      # ayni yuz icin bekleme
+
+def words_in(item, t0, t1):
+    """Bu kesim suresince soylenen kelimeler.
+
+    Ses modunda align.py kelime zamanlarini yaziyor. Metin modunda
+    (tts.py) yok, o yuzden paragrafin metnini suresine esit yayiyoruz —
+    kelimesi kelimesine degil ama hangi ucte soylendigini tutturuyor.
+    """
+    ws = item.get("words")
+    if ws:
+        return [(float(a), b) for a, b in ws if t0 <= float(a) < t1]
+    return []
+
+def spread_words(item, para):
+    """Kelime zamani yoksa paragraf metninden yaklasik zaman uret."""
+    text = str(para.get("text", "")).split()
+    if not text:
+        return []
+    st, du = float(item.get("start", 0.0)), float(item.get("dur", 0.0)) or 1.0
+    step = du / max(1, len(text))
+    return [(st + i * step, w) for i, w in enumerate(text)]
+
+class FaceCutter:
+    """Hangi kesimde kimin fotografi girecegine karar verir.
+
+    Iki sinir var. Oran siniri: video bastan sona vesikalik gosterisine
+    donmesin diye kesimlerin en fazla %40'i yuz olabilir. Bekleme suresi:
+    ayni kisi bes saniye icinde iki kez gelmesin — isim bir cumlede uc kez
+    geciyor diye ayni fotografi uc kez koymanin anlami yok.
+    """
+
+    def __init__(self, photos, rng):
+        self.rng = rng
+        self.enabled = False
+        self.used = 0
+        self.cuts = 0
+        self.last_at = {}
+        self.last_path = None
+        self.hits = {}
+        self.matched_pool = 0
+        if not (FACE_SYNC and photos):
+            return
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import faces as _F
+            self.F = _F
+            self.index = _F.build_index(photos)
+        except Exception as e:
+            print(f"[assemble] yuz kesimi kapali ({e})", flush=True)
+            return
+        n = len(self.index["full"])
+        if n:
+            self.enabled = True
+            print(f"[assemble] yuz kesimi acik: {n} kisi tanindi "
+                  f"({', '.join(sorted(self.index['full'])[:4])}...)", flush=True)
+
+    def want(self, words, t, dur):
+        """Bu kesimde bir yuz var mi? Varsa dosya yolu, yoksa None."""
+        self.cuts += 1
+        if not self.enabled or dur < 1.2 or not words:
+            return None
+        if self.used + 1 > FACE_SHARE * max(self.cuts, 12):
+            return None
+        hit = self.F.find(self.index, words)
+        if not hit:
+            return None
+        paths, name, said_at = hit
+        if t - self.last_at.get(name, -1e9) < FACE_GAP:
+            return None
+        # Ayni kisinin birden fazla fotografi varsa sirayla don, ayni kare
+        # ikinci kez gelmesin.
+        k = self.hits.get(name, 0)
+        self.hits[name] = k + 1
+        path = paths[k % len(paths)]
+        if path == self.last_path and len(paths) > 1:
+            path = paths[(k + 1) % len(paths)]
+        self.last_at[name] = t
+        self.last_path = path
+        self.used += 1
+        return path
+
+    def lookup(self, words):
+        """Sadece "bu metinde kim geciyor" — sayac ve sinir isletmez.
+        Paragraf basina konan 2.5D fotograf bunu kullaniyor, boylece iki
+        ayri eslestirme mantigi olmuyor."""
+        if not self.enabled or not words:
+            return None
+        hit = self.F.find(self.index, words)
+        return hit[0][0] if hit else None
+
+    def pool_pick(self, pool, words):
+        """Fotograf gosterilecekse, konusulan kisinin fotografi olsun.
+
+        Eskiden buradaki fotograf karistirilmis desteden geliyordu: metin
+        Towns'tan bahsederken ekrana Hart gelebiliyordu. Artik once o
+        paragrafta adi gecen kisiye bakiliyor, kimse gecmiyorsa deste
+        eskisi gibi devreye giriyor.
+        """
+        if self.enabled and words:
+            hit = self.F.find(self.index, words)
+            if hit:
+                paths, name, _t = hit
+                k = self.hits.get(name, 0)
+                self.hits[name] = k + 1
+                path = paths[k % len(paths)]
+                if path == self.last_path and len(paths) > 1:
+                    path = paths[(k + 1) % len(paths)]
+                self.last_path = path
+                self.matched_pool += 1
+                return path, (self.matched_pool % 2 == 0)
+        return pool.pick()
+
+    def report(self):
+        if self.enabled:
+            names = ", ".join(f"{n}x{c}" for n, c in
+                              sorted(self.hits.items(), key=lambda x: -x[1])[:6])
+            print(f"[assemble] senkron yuz: {self.used} kesim + "
+                  f"{self.matched_pool} isme gore foto "
+                  f"({self.used * 100 // max(1, self.cuts)}%) — {names}",
+                  flush=True)
+
+
 def main():
     script_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(
         BASE, "content", "current", "script.json")
@@ -492,6 +633,7 @@ def main():
     photos = media_lib("photos", ("*.jpg", "*.jpeg", "*.png", "*.webp"))
     pmap = photo_lookup(photos)
     print(f"[assemble] photo library: {len(photos)} ({list(pmap)[:6]}...)")
+    FACES = FaceCutter(photos, rng)
     seg_dir = os.path.join(BASE, "work", "segs")
     os.makedirs(seg_dir, exist_ok=True)
 
@@ -618,6 +760,24 @@ def main():
                 for k, cd in enumerate(lens):
                     bp = os.path.join(seg_dir, f"b_{i:04d}_{k}.mp4")
                     zoom, slow = 1.0, 1.0
+
+                    # Bu kesim sirasinda bir oyuncunun adi geciyorsa
+                    # stok goruntu yerine o kisinin fotografi.
+                    here = seg_t0 + sum(lens[:k])
+                    fw = words_in(it, here, here + cd) or \
+                         [w for w in spread_words(it, para)
+                          if here <= w[0] < here + cd]
+                    fimg = FACES.want(fw, here, cd)
+                    if fimg:
+                        try:
+                            photo_segment(fimg, cd, bp,
+                                          caption=(cap if (k == 0 and not photo)
+                                                   else None))
+                            parts.append(bp)
+                            continue
+                        except Exception as fe:
+                            print(f"[assemble] yuz karesi atlandi "
+                                  f"({os.path.basename(fimg)}: {fe})", flush=True)
                     prev = broll.last()
 
                     # A cut-in: same footage, tighter framing. Reads as a
@@ -750,6 +910,7 @@ def main():
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
          "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
          "-movflags", "+faststart", "-shortest", final])
+    FACES.report()
     print(f"[assemble] DONE -> work/final.mp4 ({ffdur(final)/60:.1f} min)")
 
 if __name__ == "__main__":

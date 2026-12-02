@@ -106,6 +106,54 @@ jobs:
           fi
           gh release download music -R "$MUSIC_REPO" -D work/music || echo "no music release"
           gh release download photos -R "$MEDIA_REPO" -D work/photos || echo "no photos release"
+          # ---- BROLL RELEASE'LERINDEKI FOTOGRAFLAR ---------------------------
+          # Oyuncu fotograflari bazen photos release'ine, bazen dogrudan broll /
+          # broll2 / broll3 icine yukleniyor. assemble.py work/broll altinda sadece
+          # video uzantilarini tariyor, yani oraya atilan jpg'ler sessizce yok
+          # sayiliyordu. Burada butun broll etiketleri fotograf icin de taranip
+          # bulunanlar work/photos altina iniyor.
+          mkdir -p work/photos
+          : > work/photo_list.txt
+          # broll_tags sadece broll, broll2, broll3... icin. Knicks'te fotograflar
+          # "broll-knicks" release'ine yuklendi; o yuzden burada broll ile BASLAYAN
+          # butun etiketler taraniyor, sadece numaralilar degil.
+          photo_tags=$(gh release list -R "$MEDIA_REPO" --limit 1000 --json tagName \
+                       -q '.[].tagName' 2>/dev/null | grep -E '^broll' || true)
+          [ -n "$photo_tags" ] || photo_tags="$broll_tags"
+          for tag in $photo_tags; do
+            gh release view "$tag" -R "$MEDIA_REPO" --json assets \
+               -q '.assets[].name' 2>/dev/null \
+            | while read -r name; do
+                case "$name" in
+                  *.jpg|*.JPG|*.jpeg|*.JPEG|*.png|*.PNG|*.webp|*.WEBP)
+                    printf '%s\t%s\n' "$tag" "$name" >> work/photo_list.txt ;;
+                esac
+              done
+          done
+          n_photo=$(wc -l < work/photo_list.txt)
+          if [ "$n_photo" -gt 0 ]; then
+            echo "BROLL ICINDE FOTOGRAF: $n_photo dosya -> work/photos"
+            export GH_TOKEN
+            dl_photo() {
+              tag=${1%%$'\t'*}; file=${1#*$'\t'}
+              [ -n "$file" ] || return 0
+              pat=$(printf '%s' "$file" | sed 's/[][*?\\]/\\&/g')
+              gh release download "$tag" -R "$MEDIA_REPO" -p "$pat" \
+                -D work/photos --clobber >/dev/null 2>&1 \
+                || echo "foto indirilemedi: $tag / $file"
+            }
+            export -f dl_photo
+            tr '\n' '\0' < work/photo_list.txt \
+              | xargs -0 -P 8 -I{} bash -c 'dl_photo "$@"' _ {}
+          fi
+          # Son guvenlik agi: etiket adi ne olursa olsun, work/broll altina inmis
+          # her fotograf work/photos'a tasiniyor. assemble.py work/broll'da sadece
+          # video uzantilarini tariyor, orada kalan bir jpg hicbir ise yaramaz.
+          moved=$(find work/broll -type f \( -iname '*.jpg' -o -iname '*.jpeg' \
+                  -o -iname '*.png' -o -iname '*.webp' \) -print -exec mv -f {} work/photos/ \; 2>/dev/null | wc -l)
+          [ "$moved" -gt 0 ] && echo "work/broll icinden tasinan fotograf: $moved"
+          echo "toplam fotograf: $(find work/photos -type f 2>/dev/null | wc -l)"
+          # ---- BROLL FOTOGRAFLARI SONU ---------------------------------------
           python3 scripts/photos.py content/current/script.json || echo "auto photos skipped"
 
       - name: Visuals

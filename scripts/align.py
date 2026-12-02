@@ -216,9 +216,17 @@ def main():
 
             paras.append({"text": text, "card_title": card_title,
                           "card_lines": card_lines})
+            # Whisper gives us a timestamp per word and we were throwing it
+            # away, keeping only where each paragraph began. Without it the
+            # editor can only know "this player is named somewhere in the next
+            # twenty seconds", which is not sync. Kept rounded and flat, two
+            # values per word, so the file stays small.
+            wt = [[round(float(w0), 2), str(txt)] for w0, _w1, txt in words
+                  if str(txt).strip()]
             timings.append({"idx": idx, "section": len(sections), "para": pi,
                             "start": round(start, 3),
-                            "dur": round(max(0.8, end - start), 3)})
+                            "dur": round(max(0.8, end - start), 3),
+                            "words": wt})
             idx += 1
         sections.append({"heading": "", "paragraphs": paras})
 
