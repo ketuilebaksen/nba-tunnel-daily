@@ -133,10 +133,85 @@ jobs:
           # (assemble.py work/broll'u alt klasorleriyle birlikte tarar).
           broll_tags=$(gh release list -R "$MEDIA_REPO" --limit 1000 --json tagName -q '.[].tagName' | grep -E '^broll[0-9]*$' || true)
           [ -n "$broll_tags" ] || broll_tags="broll"
+          # ---- YENI / ESKI STOK KARISIMI -------------------------------------
+          # Yeni klipler bazen broll'e, bazen broll2'ye, bazen broll3'e yuklendi.
+          # Yani etiket adina bakarak "yeni" olani bulamayiz. Bunun yerine her
+          # dosyanin GitHub'a YUKLENME TARIHINE bakiyoruz: esikten sonra yuklenen
+          # her klip yeni sayilir, hangi release'de oldugu farketmez.
+          NEW_SHARE=${NEW_STOCK_SHARE:-70}
+          SINCE="${NEW_STOCK_SINCE:-}"
+          if [ -z "$SINCE" ]; then
+            SINCE=$(date -u -d "${NEW_STOCK_DAYS:-30} days ago" +%Y-%m-%dT%H:%M:%SZ)
+          fi
+          echo "YENI STOK ESIGI: $SINCE   (hedef karisim: %$NEW_SHARE yeni)"
+          
+          : > work/broll_new.txt
+          : > work/broll_old.txt
           for tag in $broll_tags; do
-            mkdir -p "work/broll/$tag"
-            gh release download "$tag" -R "$MEDIA_REPO" -D "work/broll/$tag" || echo "no $tag release"
+            gh release view "$tag" -R "$MEDIA_REPO" --json assets \
+               -q '.assets[] | "\(.createdAt)\t\(.name)"' 2>/dev/null \
+            | while IFS=$'\t' read -r created name; do
+                case "$name" in
+                  *.mp4|*.MP4|*.mov|*.MOV|*.mkv|*.webm|*.m4v) ;;
+                  *) continue ;;
+                esac
+                if [[ "$created" > "$SINCE" ]]; then
+                  printf '%s\t%s\n' "$tag" "$name" >> work/broll_new.txt
+                else
+                  printf '%s\t%s\n' "$tag" "$name" >> work/broll_old.txt
+                fi
+              done
           done
+          
+          n_new=$(wc -l < work/broll_new.txt)
+          n_old=$(wc -l < work/broll_old.txt)
+          limit=${BROLL_SAMPLE:-320}
+          echo "STOK HAVUZU: $n_new yeni + $n_old eski klip bulundu"
+          
+          if [ "$((n_new + n_old))" -eq 0 ]; then
+            echo "UYARI: hic stok klip bulunamadi — broll release'i taslakta mi kaldi?"
+            : > work/broll_pick.txt
+          else
+            want_new=$(( limit * NEW_SHARE / 100 ))
+            want_old=$(( limit - want_new ))
+            [ "$want_new" -le "$n_new" ] || want_new=$n_new
+            [ "$want_old" -le "$n_old" ] || want_old=$n_old
+            # Bir taraf hedefi dolduramiyorsa (ornegin o kanala henuz yeni stok
+            # yuklenmediyse) eksigi digerinden tamamla — video yarim kalmasin.
+            deficit=$(( limit - want_new - want_old ))
+            if [ "$deficit" -gt 0 ] && [ "$n_new" -gt "$want_new" ]; then
+              add=$(( n_new - want_new )); [ "$add" -gt "$deficit" ] && add=$deficit
+              want_new=$(( want_new + add )); deficit=$(( deficit - add ))
+            fi
+            if [ "$deficit" -gt 0 ] && [ "$n_old" -gt "$want_old" ]; then
+              add=$(( n_old - want_old )); [ "$add" -gt "$deficit" ] && add=$deficit
+              want_old=$(( want_old + add ))
+            fi
+            : > work/broll_pick.txt
+            [ "$want_new" -gt 0 ] && shuf -n "$want_new" work/broll_new.txt >> work/broll_pick.txt
+            [ "$want_old" -gt 0 ] && shuf -n "$want_old" work/broll_old.txt >> work/broll_pick.txt
+            total=$(( want_new + want_old ))
+            pct=0; [ "$total" -gt 0 ] && pct=$(( want_new * 100 / total ))
+            echo "BU VIDEO: $want_new yeni + $want_old eski = $total klip  (%$pct yeni)"
+          fi
+          
+          export GH_TOKEN MEDIA_REPO GITHUB_REPOSITORY
+          dl_one() {
+            tag=${1%%$'\t'*}; file=${1#*$'\t'}
+            [ -n "$file" ] || return 0
+            mkdir -p "work/broll/$tag"
+            pat=$(printf '%s' "$file" | sed 's/[][*?\\]/\\&/g')
+            gh release download "$tag" -R "$MEDIA_REPO" -p "$pat" \
+              -D "work/broll/$tag" --clobber >/dev/null 2>&1 \
+              || echo "indirilemedi: $tag / $file"
+          }
+          export -f dl_one
+          if [ -s work/broll_pick.txt ]; then
+            tr '\n' '\0' < work/broll_pick.txt \
+              | xargs -0 -P 8 -I{} bash -c 'dl_one "$@"' _ {}
+          fi
+          echo "indirilen klip: $(find work/broll -type f 2>/dev/null | wc -l)"
+          # ---- YENI / ESKI STOK KARISIMI SONU --------------------------------
           # NBA Tunnel'in KENDI stok havuzu. Knicks'ten gelen havuza EK olarak
           # kullaniliyor. 250+ klibin hepsini her render'da indirmek diski
           # dolduruyor ve dakikalar yiyor; o yuzden her videoda rastgele bir

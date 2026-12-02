@@ -150,6 +150,71 @@ class Broll:
             return None
         return self.clips[self.recent[-1]]
 
+# ---------------------------------------------------------------- yeni/eski
+# Bu ayin videolarinda goruntunun belli bir yuzdesi YENI yuklenen stoktan
+# gelsin isteniyor. Havuzu %70 yeni klipten kurmak yetmiyor: secici ard
+# arda ayni cekimden klip koymamak icin aile degistirmeye calisiyor ve yeni
+# klipler genelde eski kliplerden farkli bir isim ailesinde oldugu icin
+# secim yeni/eski/yeni/eski diye donup orani %50'ye cekiyor. Olctuk, oyle
+# oluyor. O yuzden oran burada, secimin kendisinde tutuluyor.
+#
+# Hangi klibin yeni oldugunu is akisi work/broll_new.txt dosyasina yaziyor
+# (release etiketi + dosya adi). Etikete bakmiyoruz cunku yeni klipler
+# bazen broll'e, bazen broll2'ye yuklendi — olcut dosyanin yuklenme tarihi.
+NEW_MIX = float(os.environ.get("NEW_STOCK_SHARE", "70")) / 100.0
+
+def _new_clip_set():
+    path = os.path.join(BASE, "work", "broll_new.txt")
+    out = set()
+    try:
+        with open(path, encoding="utf-8", errors="ignore") as f:
+            for line in f:
+                parts = line.rstrip("\n").split("\t")
+                if len(parts) == 2 and parts[1]:
+                    out.add((parts[0], parts[1]))
+    except OSError:
+        pass
+    return out
+
+def _install_new_old_mix(cls):
+    """Mevcut secim mantigini bozmadan uzerine oran kontrolu koy.
+
+    pick() yeniden yazilmiyor, sarmalaniyor: her cagri kendi sogutma,
+    aile ve gorsel benzerlik kurallarini aynen uyguluyor; biz sadece
+    gelen klip yanlis gruptansa birkac kez yeniden cekiyoruz.
+    """
+    new_set = _new_clip_set()
+    if not new_set or not (0.0 < NEW_MIX < 1.0):
+        print("[assemble] yeni/eski karisimi uygulanmadi "
+              f"({len(new_set)} yeni klip isaretli, hedef %{NEW_MIX*100:.0f})")
+        return
+
+    def is_new(path):
+        parts = os.path.normpath(path).split(os.sep)
+        return len(parts) >= 2 and (parts[-2], parts[-1]) in new_set
+
+    base_pick = cls.pick
+
+    def pick(self, need, *a, **kw):
+        shown = getattr(self, "_mix_total", 0)
+        fresh = getattr(self, "_mix_new", 0)
+        want_new = fresh < NEW_MIX * (shown + 1)
+        res = base_pick(self, need, *a, **kw)
+        for _ in range(6):
+            if is_new(res[0]) == want_new:
+                break
+            res = base_pick(self, need, *a, **kw)
+        self._mix_total = shown + 1
+        self._mix_new = fresh + (1 if is_new(res[0]) else 0)
+        return res
+
+    cls.pick = pick
+    cls._mix_installed = True
+    print(f"[assemble] yeni/eski karisimi acik: hedef %{NEW_MIX*100:.0f} yeni "
+          f"({len(new_set)} klip yeni olarak isaretli)")
+
+_install_new_old_mix(Broll)
+
 def broll_cut(src, start, dur, out, caption=None, big_word=None, flash=True,
               zoom=1.0, slow=1.0):
     """One cut of stock footage.
