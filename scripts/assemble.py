@@ -68,7 +68,23 @@ OPENER_FOOTAGE = os.environ.get("OPENER_FOOTAGE", "1") != "0"
 
 # The branded opener runs silent, so the video starts with a few seconds of
 # nobody talking. Set INTRO=0 and the video opens on the first spoken word.
-INTRO_ON = os.environ.get("INTRO", "1") != "0"
+# ---------------------------------------------------------- kurgu stili
+# 15 Aralik: kalip gorunen yazilar kaldirildi. Her parca channel.json'dan
+# acilip kapanabiliyor; ayni adli depo degiskeni (BUYUK HARF) onu ezer.
+def _sw(key, default=True):
+    v = os.environ.get(key.upper())
+    if v in (None, ""):
+        try:
+            import channel as _C
+            v = _C.get(key, default)
+        except Exception:
+            v = default
+    return str(v).lower() not in ("0", "false", "no", "off")
+
+POPUPS = _sw("popups")          # konusma/mesaj balonu, BOOM!, alt bant
+HOOK_PAGES = _sw("hook_pages")  # acilista ucan baslik sayfalari
+OUTRO_ON = _sw("outro")         # "THANKS FOR WATCHING" kapanis karti
+INTRO_ON = _sw("intro")         # kanal adi acilis karti (+ INTRO=0 ortam degiskeni)
 
 RHYTHM = None          # (envelope, hop) once the narration has been read
 
@@ -428,6 +444,8 @@ def make_intro(broll, seg_dir):
     return files, d_total
 
 def make_outro(seg_dir):
+    if not OUTRO_ON:
+        return [], 0.0
     card = os.path.join(BASE, "work", "outro.jpg")
     if not os.path.exists(card):
         return [], 0.0
@@ -723,10 +741,10 @@ def main():
         # decide overlay for this paragraph (counters advance even on cache)
         ov_kind = None
         if not is_hook:
-            if it["para"] == 0 and si > 0:
+            if POPUPS and it["para"] == 0 and si > 0:
                 ov_kind = "lower3"          # chapter marker on every section start
                 last_popup_t = t0
-            elif dur >= 8 and (t0 - last_popup_t) >= OVERLAY_EVERY and para.get("card_lines"):
+            elif POPUPS and OVERLAY_KINDS and dur >= 8 and (t0 - last_popup_t) >= OVERLAY_EVERY and para.get("card_lines"):
                 ov_kind = OVERLAY_KINDS[ov_slot % len(OVERLAY_KINDS)]
                 ov_slot += 1
                 last_popup_t = t0
@@ -737,7 +755,7 @@ def main():
             # The opener: a 2.5D parallax shot with headline pages flying over
             # it. This is the only place in the video where text arrives in
             # bursts — the first seconds have to earn the rest of the watch.
-            if i == 0:
+            if i == 0 and HOOK_PAGES:
                 try:
                     od = min(HOOK_MAX, dur)
                     op = os.path.join(seg_dir, "hook_open.mp4")

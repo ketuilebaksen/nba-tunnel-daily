@@ -6,7 +6,10 @@
   "hook_cut": 2.5,
   "body_cut": 6.5,
   "photo_zoom": 0.05,
-  "overlay_kinds": ["lower3", "speech"],
+  "overlay_kinds": [
+    "lower3",
+    "speech"
+  ],
   "overlay_every_sec": 45,
   "bounce": false,
   "tts_engine": "eleven",
@@ -14,9 +17,25 @@
   "google_voice_early": "en-GB-Chirp3-HD-Orus",
   "google_voice_late": "en-GB-Chirp3-HD-Orus",
   "palette": {
-    "primary": [70, 130, 220],
-    "secondary": [190, 200, 220],
-    "ink": [8, 12, 24]
+    "primary": [
+      70,
+      130,
+      220
+    ],
+    "secondary": [
+      190,
+      200,
+      220
+    ],
+    "ink": [
+      8,
+      12,
+      24
+    ]
   },
-  "thumb_engine": "none"
+  "thumb_engine": "none",
+  "popups": false,
+  "hook_pages": false,
+  "intro": false,
+  "outro": false
 }
