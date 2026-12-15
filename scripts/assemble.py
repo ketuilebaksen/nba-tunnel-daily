@@ -84,7 +84,8 @@ def _sw(key, default=True):
 POPUPS = _sw("popups")          # konusma/mesaj balonu, BOOM!, alt bant
 HOOK_PAGES = _sw("hook_pages")  # acilista ucan baslik sayfalari
 OUTRO_ON = _sw("outro")         # "THANKS FOR WATCHING" kapanis karti
-INTRO_ON = _sw("intro")         # kanal adi acilis karti (+ INTRO=0 ortam degiskeni)
+INTRO_ON = _sw("intro")
+KENBURNS = _sw("kenburns")      # her goruntuye sakin yakinlasma / kaydirma         # kanal adi acilis karti (+ INTRO=0 ortam degiskeni)
 
 RHYTHM = None          # (envelope, hop) once the narration has been read
 
@@ -253,6 +254,17 @@ def broll_cut(src, start, dur, out, caption=None, big_word=None, flash=True,
         vf.insert(0, f"setpts=PTS/{slow:.3f}")
     if SHARPEN:
         vf.insert(2, "unsharp=3:3:0.3:3:3:0.0")
+    static_vf = list(vf)
+    if KENBURNS:
+        # Her kesimde farkli, sakin bir kamera hareketi (kenburns.py).
+        # Yazilar hareketten SONRA ekleniyor: goruntu kayarken yazi sabit.
+        import kenburns as KB
+        vf = ([f"setpts=PTS/{slow:.3f}"] if slow < 1.0 else []) + [
+            "scale=1920:1080:force_original_aspect_ratio=increase:"
+            "flags=lanczos+accurate_rnd+full_chroma_int",
+            "crop=1920:1080", f"fps={FPS}"] + (
+            ["unsharp=3:3:0.3:3:3:0.0"] if SHARPEN else []) + [
+            KB.move(dur, FPS, base=zoom)]
     n_plain = len(vf)          # everything after this point is text overlay
     # transition flash disabled (owner preference)
     if caption:
@@ -278,7 +290,13 @@ def broll_cut(src, start, dur, out, caption=None, big_word=None, flash=True,
         # a caption must never cost us the whole video — drop the text and go on
         print(f"[assemble] text overlay failed on {os.path.basename(src)} "
               f"— rendering this cut without it", flush=True)
-        _encode(vf[:n_plain])
+        try:
+            _encode(vf[:n_plain])
+        except subprocess.CalledProcessError:
+            if not KENBURNS:
+                raise
+            print("[assemble] kamera hareketi basarisiz — bu kesim sabit", flush=True)
+            _encode(static_vf)
 
 def photo_segment(img, dur, out, caption=None):
     frames = max(2, round(dur * FPS))
@@ -293,6 +311,11 @@ def photo_segment(img, dur, out, caption=None):
              f"flags=lanczos+accurate_rnd,crop=2400:1350,"
              f"zoompan=z='{z}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
              f":s=1920x1080:fps={FPS},format=yuv420p")
+    if KENBURNS:
+        import kenburns as KB
+        plain = (f"scale=1920:1080:force_original_aspect_ratio=increase:"
+                 f"flags=lanczos+accurate_rnd,crop=1920:1080,fps={FPS},"
+                 f"{KB.move(dur, FPS)},format=yuv420p")
     vf = plain
     if caption:
         vf += (f",drawtext=fontfile='{FONT}':text='{esc(caption)}':"
