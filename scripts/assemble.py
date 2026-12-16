@@ -21,6 +21,14 @@ BODY_CUT = 3.4           # seconds per body cut (calmer, professional)
 BODY_BROLL_EVERY = 4     # every Nth body paragraph -> b-roll interlude
 NARR_GAIN = float(os.environ.get("NARR_GAIN", "12.0"))     # dB
 MUSIC_GAIN = float(os.environ.get("MUSIC_GAIN", "-18.5"))  # dB
+# 16 Aralik: konusmaci zor duyuluyordu, muzik kisildi. channel.json'daki
+# "music_trim_db" muzigi bu kanal icin o kadar dB asagi (eksi) ya da yukari
+# ceker; 0 eski seviye. Depo degiskeni MUSIC_GAIN verilirse yine o gecerli.
+try:
+    import channel as _CHM
+    MUSIC_GAIN += float(_CHM.get("music_trim_db", 0) or 0)
+except Exception:
+    pass
 NARR_PEAK = float(os.environ.get("NARR_PEAK_DBFS", "-3.0"))  # safe headroom
 SFX_GAIN = float(os.environ.get("SFX_GAIN", "-15"))        # dB
 MAX_SFX = int(os.environ.get("MAX_SFX", "5"))

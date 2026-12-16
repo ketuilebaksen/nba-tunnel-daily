@@ -38,5 +38,6 @@
   "hook_pages": false,
   "intro": false,
   "outro": false,
-  "kenburns": true
+  "kenburns": true,
+  "music_trim_db": -4
 }
