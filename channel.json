@@ -39,5 +39,24 @@
   "intro": false,
   "outro": false,
   "kenburns": true,
-  "music_trim_db": -4
+  "music_trim_db": -4,
+  "gfx": {
+    "on": false,
+    "family": "glass",
+    "font": "inter",
+    "side": "left",
+    "motion": "slide",
+    "skew": 0,
+    "radius": 0,
+    "margin": 90,
+    "lift": 84,
+    "stat_flip": false,
+    "every": 25,
+    "kinds": [
+      "title",
+      "player",
+      "stat",
+      "punch"
+    ]
+  }
 }
