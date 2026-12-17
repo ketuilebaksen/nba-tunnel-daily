@@ -7,7 +7,11 @@ Ne yapar
     title   videonun basligi, ilk saniyelerde
     player  bir oyuncunun adi ilk gectiginde isim bandi (ad, mevki, takim)
     stat    anlatimda soylenen bir rakam ("827 rushing yards") buyuk sayi karti
+    score   anlatimda gecen mac skoru ("27-24") ve yaninda anilan takimlar
     punch   align.py'nin sectigi vurucu cumle
+  "placement": "vary" iken grafikler her videoda baska kosede/yukseklikte
+  cikar (sol-sag, alt-ust); sira videonun basligindan turetilir, yani ayni
+  kanalin iki videosu bile ayni dizilimi vermez.
   Hepsi anlatimdaki kelimenin soylendigi ana oturur. Rakamlar ve isimler
   yalnizca seslendirmede gercekten gecenlerden alinir; uydurma veri yok.
 
@@ -23,7 +27,7 @@ Kanal kimligi
 Kapatmak icin: channel.json "gfx": {"on": false}  ya da depo degiskeni GFX=0.
 Hata olursa video grafiksiz devam eder; bu dosya kurguyu asla durdurmaz.
 """
-import json, os, re, shutil, subprocess, sys, unicodedata
+import json, os, random, re, shutil, subprocess, sys, unicodedata, zlib
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.join(BASE, "remotion")
@@ -43,9 +47,11 @@ DEFAULT = {
     "lift": 70,              # bandin alt kenardan yuksekligi (px)
     "stat_flip": False,      # sayi kartlari karsi tarafta ciksin
     "every": 24,             # iki grafik arasi en az sure (sn)
-    "kinds": ["title", "player", "stat", "punch"],
+    "kinds": ["title", "player", "stat", "score", "punch"],
+    "placement": "vary",     # vary: her grafik baska kosede | fixed: hep ayni yer
     "max_seconds": 150,      # bir videoda toplam grafik suresi ust siniri
-    "dur": {"title": 5.0, "player": 4.2, "stat": 3.8, "punch": 3.6},
+    "dur": {"title": 5.0, "player": 4.2, "stat": 3.8, "score": 4.4,
+            "punch": 3.6},
     "player_gap": 900,       # ayni oyuncunun bandi tekrar gelmeden once (sn)
 }
 
@@ -86,6 +92,27 @@ COMMON = {"love", "hall", "hill", "fields", "ward", "bush", "white", "brown",
           "north", "south", "east", "field", "street", "house", "mason",
           "judge", "chase", "hunter", "fox", "wolf", "lamb", "sample", "cross"}
 SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v"}
+
+NFL_TEAMS = ["cardinals", "falcons", "ravens", "bills", "panthers", "bears",
+             "bengals", "browns", "cowboys", "broncos", "lions", "packers",
+             "texans", "colts", "jaguars", "chiefs", "raiders", "chargers",
+             "rams", "dolphins", "vikings", "patriots", "saints", "giants",
+             "jets", "eagles", "steelers", "49ers", "niners", "seahawks",
+             "buccaneers", "bucs", "titans", "commanders"]
+NBA_TEAMS = ["hawks", "celtics", "nets", "hornets", "bulls", "cavaliers",
+             "cavs", "mavericks", "mavs", "nuggets", "pistons", "warriors",
+             "rockets", "pacers", "clippers", "lakers", "grizzlies", "heat",
+             "bucks", "timberwolves", "wolves", "pelicans", "knicks",
+             "thunder", "magic", "76ers", "sixers", "suns", "blazers",
+             "kings", "spurs", "raptors", "jazz", "wizards"]
+TEAM_SHOW = {"niners": "49ERS", "bucs": "BUCCANEERS", "cavs": "CAVALIERS",
+             "mavs": "MAVERICKS", "wolves": "TIMBERWOLVES", "sixers": "76ERS"}
+SCORE_CTX = {"win", "wins", "won", "winning", "victory", "beat", "beats",
+             "beating", "defeat", "defeated", "loss", "lost", "losing",
+             "fell", "final", "score", "scored", "lead", "led", "leading",
+             "trailed", "trailing", "blowout", "thriller", "overtime",
+             "game", "halftime", "comeback", "upset", "rout", "routed"}
+RECORD_CTX = {"record", "start", "season", "stretch", "run", "streak"}
 
 ONES = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5,
         "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11,
@@ -409,12 +436,74 @@ def _find_stats(words):
     return out
 
 
+def _find_scores(words, league, home):
+    """[(t, 'A-B', alt_satir)] — anlatimda gecen mac skorlari.
+
+    Skoru kimin attigini cumleden kestirmek yanlis sonuc gosterme riski
+    tasir; o yuzden kart tarafsizdir: skor soylendigi sirayla, altinda
+    cumlede gecen takimlar.
+    """
+    nba = str(league).upper() == "NBA"
+    teams = set(NBA_TEAMS if nba else NFL_TEAMS)
+    lo, hi = (60, 190) if nba else (0, 80)
+    out, n, i = [], len(words), 0
+    toks = [_norm(w) for _t, w in words]
+    while i < n:
+        a = b = None
+        used = 0
+        raw = str(words[i][1]).strip().rstrip(".,;:!?")
+        m = re.fullmatch(r"(\d{1,3})\s?[-\u2013\u2014]\s?(\d{1,3})", raw)
+        if m:
+            a, b, used = int(m.group(1)), int(m.group(2)), 1
+        else:
+            g = _num_at(words, i)
+            if g and not g[2] and g[0] == int(g[0]):
+                j = i + g[1]
+                if j + 1 < n and toks[j] == "to":
+                    h = _num_at(words, j + 1)
+                    if h and not h[2] and h[0] == int(h[0]):
+                        a, b, used = int(g[0]), int(h[0]), g[1] + 1 + h[1]
+        if a is None:
+            i += 1
+            continue
+        w0, w1 = max(0, i - 14), min(n, i + used + 10)
+        ctx = set(toks[w0:w1])
+        near = set(toks[max(0, i - 4):min(n, i + used + 4)])
+        ok = (lo <= a <= hi and lo <= b <= hi and a != b
+              and not (near & RECORD_CTX))
+        if ok and not nba:
+            ok = max(a, b) >= 13 and bool(ctx & SCORE_CTX)
+        if ok and nba:
+            ok = bool(ctx & SCORE_CTX) or bool(ctx & teams)
+        if ok:
+            found = []
+            for k in sorted(range(w0, w1), key=lambda k: abs(k - i)):
+                t = toks[k]
+                if t in teams:
+                    nm = TEAM_SHOW.get(t, t.upper())
+                    if nm not in found:
+                        found.append(nm)
+            hm = str(home or "").upper()
+            if hm and hm in found:
+                found.remove(hm)
+                pair = [hm] + found[:1]
+            elif hm and len(found) == 1 and not nba and hm.lower() in teams:
+                pair = [hm, found[0]]
+            else:
+                pair = found[:2]
+            sub = " vs ".join(pair) if len(pair) == 2 else "FINAL SCORE"
+            out.append((float(words[i][0]), f"{a}\u2013{b}", sub))
+        i += max(1, used)
+    return out
+
+
 # ------------------------------------------------------------------ plan
 class Gfx:
     def __init__(self, cfg, by_para, frames_dir, fps):
         self.cfg, self.by_para = cfg, by_para
         self.dir, self.fps = frames_dir, fps
-        self.y = 1080 - BAND_H - int(cfg.get("lift", 70))
+        lift = int(cfg.get("lift", 70))
+        self.y = {"low": 1080 - BAND_H - lift, "high": max(0, lift // 2)}
 
     def count(self):
         return sum(len(v) for v in self.by_para.values())
@@ -432,7 +521,7 @@ class Gfx:
                     "-t", f"{it['n'] / fps:.4f}",
                     "-i", os.path.join(self.dir, "f_%05d.png")]
             fc.append(f"[{k}:v]format=rgba,setpts=PTS-STARTPTS+{it['at']:.3f}/TB[g{k}]")
-            fc.append(f"[{last}][g{k}]overlay=0:{self.y}:eof_action=pass:"
+            fc.append(f"[{last}][g{k}]overlay=0:{self.y[it.get('band', 'low')]}:eof_action=pass:"
                       f"format=auto[v{k}]")
             last = f"v{k}"
         fc.append(f"[{last}]format=yuv420p[vo]")
@@ -486,6 +575,13 @@ def plan(script, tm, paras, cfg, fps):
             continue
         para = paras[i][2]
         ws = words_of(it, para)
+        if "score" in kinds:
+            try:
+                for t, txt, sub in _find_scores(ws, chd.get("league", ""),
+                                                chd.get("nickname", "")):
+                    cands.append((-1, t, i, "score", {"value": txt, "sub": sub}))
+            except Exception as e:
+                print(f"[gfx] skor taramasi atlandi ({e})", flush=True)
         if "stat" in kinds:
             for t, txt, label, val, dec, pre, suf in _find_stats(ws):
                 cands.append((0, t, i, "stat", {"value": txt, "label": label,
@@ -508,10 +604,20 @@ def plan(script, tm, paras, cfg, fps):
                      float(it["start"]) + 0.5)
             cands.append((2, t, i, "punch", {"text": phrase}))
 
+    # Her videonun kendi zari: baslik + kanal adindan turer, ayni video
+    # yeniden kurulursa ayni dizilim cikar, baska videoda baska.
+    rng = random.Random(zlib.crc32((str(script.get("title", "")) + "|" +
+                                    str(chd.get("name", "")) + "|" +
+                                    str(len(items))).encode("utf-8")))
+    vary = str(cfg.get("placement", "vary")).lower() != "fixed"
+    if vary:
+        every *= rng.uniform(0.85, 1.25)
     chosen = []
     if "title" in kinds and str(script.get("title", "")).strip():
         first = items[0]
-        chosen.append((float(first["start"]) + 0.6, first["idx"], "title",
+        chosen.append((float(first["start"]) +
+                       (rng.uniform(0.5, 2.2) if vary else 0.6),
+                       first["idx"], "title",
                        {"text": str(script["title"]).strip()}))
 
     by_idx = {it["idx"]: it for it in items}
@@ -525,7 +631,7 @@ def plan(script, tm, paras, cfg, fps):
         return True
 
     # once rakamlar, sonra isimler, sonra vurucu cumleler; her biri zaman sirasiyla
-    for prio in (0, 1, 2):
+    for prio in (-1, 0, 1, 2):
         for (p, t, i, kind, data) in sorted(c for c in cands if c[0] == prio):
             d = dur.get(kind, 4.0)
             if sum(dur.get(k, 4.0) for _t, _i, k, _d in chosen) + d > budget:
@@ -535,6 +641,9 @@ def plan(script, tm, paras, cfg, fps):
     chosen.sort(key=lambda c: c[0])
 
     out = []
+    home_side = "right" if cfg.get("side") == "right" else "left"
+    spots = [(s, b) for s in ("left", "right") for b in ("low", "high")]
+    prev_spot = None
     for (t, i, kind, data) in chosen:
         it = by_idx[i]
         seg_d = float(it["dur"])
@@ -549,6 +658,15 @@ def plan(script, tm, paras, cfg, fps):
                 continue
         rec = {"kind": kind, "idx": i, "at": round(local, 3),
                "n": max(24, int(round(d * fps)))}
+        if vary:
+            spot = rng.choice([s for s in spots if s != prev_spot])
+            prev_spot = spot
+            rec["band"] = spot[1]
+            rec["flip"] = spot[0] != home_side
+        else:
+            rec["band"] = "low"
+            rec["flip"] = (kind in ("stat", "score")
+                           and bool(cfg.get("stat_flip", False)))
         if kind == "title":
             lines, size = _fit(_clean(data["text"], 120), font, 82, 50, 1480, 3)
             rec.update(kicker=str(chd.get("name", "")).upper(), lines=lines,
@@ -559,12 +677,14 @@ def plan(script, tm, paras, cfg, fps):
         elif kind == "player":
             lines, size = _fit(_clean(data["name"], 40), font, 92, 56, 1100, 1)
             rec.update(lines=lines, size=size, sub=data["role"], subSize=34)
+        elif kind == "score":
+            lines, size = _fit(data["value"], font, 176, 110, 760, 1)
+            rec.update(lines=lines, size=size, sub=data["sub"], subSize=42)
         else:
             lines, size = _fit(data["value"], font, 176, 110, 760, 1)
             rec.update(lines=lines, size=size, sub=data["label"], subSize=42,
                        num=data["num"], decimals=data["dec"],
-                       prefix=data["pre"], suffix=data["suf"],
-                       flip=bool(cfg.get("stat_flip", False)))
+                       prefix=data["pre"], suffix=data["suf"])
         out.append(rec)
     return out
 
