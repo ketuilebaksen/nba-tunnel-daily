@@ -532,13 +532,18 @@ class Gfx:
                 "-pix_fmt", "yuv420p", "-an", tmp]
         # Bir parcanin bindirmesi birkac saniye surer; takilirsa video
         # durmasin, bu parca grafiksiz kalsin (assemble hatayi yazip gecer).
-        lim = max(180, int(60 * (items[-1]["at"] + items[-1]["n"] / fps)))
+        # Normalde 10-30 sn. Bir kez takilan videoda (17 Aralik Knicks) her
+        # bindirme takiliyor: ilk takilmada bu videonun kalan grafikleri
+        # kapatilir, video grafiksiz ama zamaninda biter.
+        lim = max(120, int(10 * (items[-1]["at"] + items[-1]["n"] / fps)))
         try:
             subprocess.run(cmd, check=True, timeout=lim)
         except subprocess.TimeoutExpired:
             if os.path.exists(tmp):
                 os.remove(tmp)
-            raise RuntimeError(f"bindirme {lim} sn icinde bitmedi, atlandi")
+            self.by_para = {}  # takildi
+            raise RuntimeError(f"bindirme {lim} sn icinde bitmedi; bu videoda "
+                               f"kalan grafikler kapatildi")
         if os.path.getsize(tmp) < 5000:
             os.remove(tmp)
             raise RuntimeError("bos cikti")
