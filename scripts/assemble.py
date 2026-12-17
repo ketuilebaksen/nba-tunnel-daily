@@ -13,6 +13,36 @@ Usage: python3 scripts/assemble.py content/current/script.json
 """
 import datetime, glob, json, os, random, re, subprocess, sys
 
+# --- Takilma korumasi -------------------------------------------------------
+# 17 Aralik'ta uc video kurguda donup 1,5 saat bekledi; komutlarin hicbirinde
+# sure siniri yoktu. Artik sinir verilmemis her komut SUBPROC_TIMEOUT
+# saniyede (varsayilan 600) kesilir ve bir kez yeniden denenir; ikinci kez de
+# takilirsa hata verir. Komutlar klavye girisini (stdin) beklemesin diye
+# stdin kapatilir. Normal bir komut 3 dakikayi gecmiyor.
+_SP_RUN = subprocess.run
+_SP_TIMEOUT = int(os.environ.get("SUBPROC_TIMEOUT", "600") or 600)
+
+
+def _sp_run_guarded(*args, **kw):
+    if "stdin" not in kw and "input" not in kw:
+        kw["stdin"] = subprocess.DEVNULL
+    if kw.get("timeout") is not None:
+        return _SP_RUN(*args, **kw)
+    kw["timeout"] = _SP_TIMEOUT
+    for attempt in (1, 2):
+        try:
+            return _SP_RUN(*args, **kw)
+        except subprocess.TimeoutExpired as e:
+            c = e.cmd if isinstance(e.cmd, str) else " ".join(map(str, e.cmd))
+            print(f"[assemble] KOMUT TAKILDI ({_SP_TIMEOUT} sn, deneme "
+                  f"{attempt}/2): {c[:300]}", flush=True)
+            if attempt == 2:
+                raise
+
+
+subprocess.run = _sp_run_guarded
+# ---------------------------------------------------------------------------
+
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FPS = 24
 FONT = os.path.join(BASE, "assets", "Anton-Regular.ttf")

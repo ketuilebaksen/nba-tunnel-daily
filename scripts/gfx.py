@@ -530,7 +530,15 @@ class Gfx:
                 "-r", str(fps), "-c:v", "libx264", "-preset", str(preset),
                 "-crf", str(crf), "-x264-params", "aq-mode=3:psy-rd=1.0",
                 "-pix_fmt", "yuv420p", "-an", tmp]
-        subprocess.run(cmd, check=True)
+        # Bir parcanin bindirmesi birkac saniye surer; takilirsa video
+        # durmasin, bu parca grafiksiz kalsin (assemble hatayi yazip gecer).
+        lim = max(180, int(60 * (items[-1]["at"] + items[-1]["n"] / fps)))
+        try:
+            subprocess.run(cmd, check=True, timeout=lim)
+        except subprocess.TimeoutExpired:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+            raise RuntimeError(f"bindirme {lim} sn icinde bitmedi, atlandi")
         if os.path.getsize(tmp) < 5000:
             os.remove(tmp)
             raise RuntimeError("bos cikti")

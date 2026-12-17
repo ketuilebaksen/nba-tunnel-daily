@@ -41,11 +41,52 @@ def _ascii(s):
                    if not unicodedata.combining(c))
 
 
+_TEAM = None
+# Kisi olmayan kareler ("browns_celebration_01"). Genel havuzda kalirlar,
+# yalnizca "bu kisi anilinca goster" eslemesine girmezler.
+_GENERIC = {
+    "celebration", "defense", "offense", "logo", "stadium", "fans", "crowd",
+    "team", "huddle", "sideline", "field", "arena", "court", "helmet",
+    "jersey", "practice", "training", "camp", "locker", "tunnel", "flag",
+}
+
+
+def _team_words():
+    """Kanalin takim adlari (channel.json): dosya adinin basindaki takim
+    oneki ("browns_carson-schwesinger_01_1100x734.jpg") kisi adi sanilmasin."""
+    global _TEAM
+    if _TEAM is None:
+        _TEAM = set()
+        try:
+            import json
+            here = os.path.dirname(os.path.abspath(__file__))
+            with open(os.path.join(here, "..", "channel.json")) as f:
+                cfg = json.load(f)
+            for k in ("team", "nickname", "name", "short", "city"):
+                v = cfg.get(k)
+                if isinstance(v, str):
+                    _TEAM.update(_ascii(v).lower().split())
+        except Exception:
+            pass
+    return _TEAM
+
+
 def name_from_filename(path):
-    """"OG_Anunoby_2.jpg" -> ["og", "anunoby"]"""
+    """"OG_Anunoby_2.jpg" -> ["og", "anunoby"]
+    "browns_carson-schwesinger_01_1100x734.jpg" -> ["carson", "schwesinger"]"""
     stem = os.path.splitext(os.path.basename(path))[0]
     stem = _ascii(stem).lower()
-    stem = re.sub(r"[^a-z']+", " ", stem)
+    # Rakam iceren parcalar (01, 1100x734, 49ers, karma kodlar) isim degil.
+    # Eskiden "1100x734" harf filtresinden "x" olarak cikip ismin sonuna
+    # ekleniyor, hicbir fotograf seslendirmeyle eslesmiyordu.
+    toks = [t for t in re.split(r"[\s_.\-]+", stem)
+            if t and not any(c.isdigit() for c in t)]
+    if any(t in _GENERIC for t in toks):
+        return []                       # kalabalik/stadyum: kisi degil
+    team = _team_words()
+    while len(toks) > 1 and re.sub(r"[^a-z]", "", toks[0]) in team:
+        toks.pop(0)
+    stem = re.sub(r"[^a-z']+", " ", " ".join(toks))
     words = [w.strip("'") for w in stem.split()]
     out = []
     for w in words:
